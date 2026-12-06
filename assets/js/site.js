@@ -85,11 +85,11 @@ if (form) {
 
 // Album covers: slowly crossfade through a few photos from each album
 const covers = document.querySelectorAll("[data-rotate]");
-if (covers.length && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+if (covers.length) {
   const timers = new Map();
   const start = (el, delay) => {
-    const slides = el.querySelectorAll(".slide");
-    let i = 0;
+    const slides = [...el.querySelectorAll(".slide")];
+    let i = Math.max(0, slides.findIndex((s) => s.classList.contains("is-active")));
     const t = setTimeout(function tick() {
       slides[i].classList.remove("is-active");
       i = (i + 1) % slides.length;

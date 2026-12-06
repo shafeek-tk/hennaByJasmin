@@ -3,7 +3,8 @@ import * as params from "@params";
 
 const gallery = document.getElementById("gallery");
 
-if (gallery) {
+// Square-grid galleries (gallery-grid) are laid out by CSS, not justified rows
+if (gallery && !gallery.classList.contains("gallery-grid")) {
   let containerWidth = 0;
   const items = gallery.querySelectorAll(".gallery-item");
 

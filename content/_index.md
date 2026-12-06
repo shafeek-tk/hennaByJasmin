@@ -13,7 +13,6 @@ recent:
   - { from: minimalistic, src: IMG_8392.jpg }
   - { from: party, src: IMG_2933.jpg }
   - { from: bridal-henna, src: IMG_0204.jpg }
-  - { from: bridal-henna, src: IMG_6496.jpg }
   - { from: party, src: IMG_9239.jpg }
   - { from: bridal-henna, src: IMG_1210.jpg }
   - { from: minimalistic, src: IMG_7372.jpg }

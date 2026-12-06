@@ -1,17 +1,18 @@
-{{/* Justified photo gallery with lightbox. Takes dict: page, images (resources), title */}}
+{{/* Photo gallery with lightbox. Takes dict: page, images (resources), grid (bool: square grid instead of justified rows) */}}
 {{ $page := .page }}
 <div class="gallery-wrap">
-  <div id="gallery" class="gallery">
+  <div id="gallery" class="gallery{{ if .grid }} gallery-grid{{ end }}">
     {{ range .images }}
       {{ $image := . }}
       {{ $o := $image.Filter images.AutoOrient }}
       {{ $thumb := $o.Process "fit 600x600 webp q75" }}
       {{ $thumb2 := $o.Process "fit 1000x1000 webp q72" }}
+      {{ if $.grid }}{{ $thumb = $o.Fill "420x420 Center webp q75" }}{{ $thumb2 = $thumb }}{{ end }}
       {{ $full := $o.Process "fit 1600x1600 webp q80" }}
       {{ $alt := partial "alt.html" (dict "img" $image "page" $page) }}
       <a class="gallery-item" href="{{ $full.RelPermalink }}" data-pswp-src="{{ $full.RelPermalink }}" data-pswp-width="{{ $full.Width }}" data-pswp-height="{{ $full.Height }}" title="{{ $alt }}" style="aspect-ratio: {{ $thumb.Width }} / {{ $thumb.Height }}">
         <figure style="background-color: {{ index $thumb.Colors 0 | default "#eee" }}; aspect-ratio: {{ $thumb.Width }} / {{ $thumb.Height }}">
-          <img src="{{ $thumb.RelPermalink }}" srcset="{{ $thumb.RelPermalink }} {{ $thumb.Width }}w, {{ $thumb2.RelPermalink }} {{ $thumb2.Width }}w" sizes="(min-width: 768px) 33vw, 50vw" width="{{ $thumb.Width }}" height="{{ $thumb.Height }}" loading="lazy" decoding="async" alt="{{ $alt }}" />
+          <img src="{{ $thumb.RelPermalink }}" srcset="{{ $thumb.RelPermalink }} {{ $thumb.Width }}w, {{ $thumb2.RelPermalink }} {{ $thumb2.Width }}w" sizes="{{ if $.grid }}(min-width: 760px) 17vw, 25vw{{ else }}(min-width: 768px) 33vw, 50vw{{ end }}" width="{{ $thumb.Width }}" height="{{ $thumb.Height }}" loading="lazy" decoding="async" alt="{{ $alt }}" />
         </figure>
       </a>
     {{ end }}
