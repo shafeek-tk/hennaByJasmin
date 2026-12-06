@@ -82,3 +82,31 @@ if (form) {
     if (done) done.hidden = false;
   });
 }
+
+// Album covers: slowly crossfade through a few photos from each album
+const covers = document.querySelectorAll("[data-rotate]");
+if (covers.length && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  const timers = new Map();
+  const start = (el, delay) => {
+    const slides = el.querySelectorAll(".slide");
+    let i = 0;
+    const t = setTimeout(function tick() {
+      slides[i].classList.remove("is-active");
+      i = (i + 1) % slides.length;
+      slides[i].classList.add("is-active");
+      timers.set(el, setTimeout(tick, 3800));
+    }, delay);
+    timers.set(el, t);
+  };
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => {
+      if (e.isIntersecting && !timers.has(e.target)) {
+        start(e.target, 2200 + [...covers].indexOf(e.target) * 900);
+      } else if (!e.isIntersecting && timers.has(e.target)) {
+        clearTimeout(timers.get(e.target));
+        timers.delete(e.target);
+      }
+    });
+  }, { threshold: 0.4 });
+  covers.forEach((c) => io.observe(c));
+}

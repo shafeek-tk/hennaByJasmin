@@ -2,12 +2,12 @@
 <html lang="{{ site.LanguageCode | default "en" }}">
   {{ partial "head.html" . }}
   <body class="{{ if .IsHome }}is-home{{ end }}">
+    <div class="bg-art" aria-hidden="true">{{ partial "mandala.html" . }}</div>
     <a class="skip-link" href="#main">Skip to content</a>
     {{ partial "header.html" . }}
     <main id="main">
       {{ block "main" . }}{{ end }}
     </main>
     {{ partial "footer.html" . }}
-    {{ partial "mobile-bar.html" . }}
   </body>
 </html>

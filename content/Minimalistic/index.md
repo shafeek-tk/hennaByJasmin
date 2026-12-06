@@ -1,11 +1,13 @@
 ---
+linkTitle: "Simple & Minimal"
 title: Simple & Minimal Henna
 seo_title: "Simple & Minimal Henna in Bellevue | Henna by Jasmin"
 description: "A small henna design just because: fingers, wrist or ankle. Clean, modern and perfect for first-timers. Quick studio sessions in Bellevue."
 lead: "Not every henna needs a wedding. A small, simple design on a finger, wrist or ankle, just because."
 card_text: "One small design, just because. Great for first-timers."
 featured_image: IMG_1156.jpg
-card_image: IMG_8392.jpg
+card_image_from: party
+card_image: IMG_6792.jpg
 service: true
 weight: 3
 sort_by: Name

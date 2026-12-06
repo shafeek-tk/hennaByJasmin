@@ -1,4 +1,5 @@
 ---
+linkTitle: "Bridal"
 title: Bridal Henna
 seo_title: "Bridal Henna in Seattle & Bellevue | Henna by Jasmin"
 description: "Detailed bridal mehndi for hands, arms and feet, made with 100% natural henna. Trials, guest henna and mehndi nights across Seattle and Bellevue."

@@ -1,23 +1,19 @@
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="{{ "/" | relURL }}" aria-label="Henna by Jasmin, home">
-      {{ partial "logo.html" . }}
       <span class="brand-name">Henna <em>by</em> Jasmin</span>
     </a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
     <nav class="site-nav" id="site-nav" aria-label="Main">
       <ul>
         {{ range site.Menus.main }}
           {{ $current := or ($.IsMenuCurrent "main" .) ($.HasMenuCurrent "main" .) }}
           <li><a href="{{ .URL }}"{{ if $current }} aria-current="page"{{ end }}>{{ .Name }}</a></li>
         {{ end }}
-        <li class="nav-contact"><a href="{{ "contact/" | relURL }}">Contact</a></li>
+        <li><a class="nav-book" href="{{ "book/" | relURL }}"{{ if eq .Layout "book" }} aria-current="page"{{ end }}>Book</a></li>
       </ul>
     </nav>
-    <div class="header-actions">
-      <a class="btn btn-primary btn-book" href="{{ "book/" | relURL }}">Book</a>
-      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
   </div>
 </header>

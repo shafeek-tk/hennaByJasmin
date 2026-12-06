@@ -1,4 +1,5 @@
 ---
+linkTitle: "Festival"
 title: Festival Henna
 seo_title: "Eid, Diwali & Karwa Chauth Henna in Seattle | Henna by Jasmin"
 description: "Festival henna in Bellevue and Seattle for Eid, Diwali, Karwa Chauth, Teej and more. Book early; festival dates fill fast."
