@@ -7,7 +7,7 @@
 </section>
 <section class="section section-tight">
   <div class="wrap book-grid">
-    <div class="card-panel">
+    <div class="card-panel book-panel">
       {{ with site.Params.tallyFormId }}
         <iframe data-tally-src="https://tally.so/embed/{{ . }}?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" loading="lazy" width="100%" height="900" frameborder="0" marginheight="0" marginwidth="0" title="Request a booking"></iframe>
         <script async src="https://tally.so/widgets/embed.js"></script>
@@ -17,8 +17,8 @@
           <label>Your name <input name="name" type="text" autocomplete="name" required /></label>
           <label>Phone <input name="phone" type="tel" autocomplete="tel" required /></label>
         </div>
-        <label><span>Email <span class="opt">(optional)</span></span> <input name="email" type="email" autocomplete="email" /></label>
         <div class="field-row">
+          <label><span>Email <span class="opt">(optional)</span></span> <input name="email" type="email" autocomplete="email" /></label>
           <label>Occasion
             <select name="occasion" required>
               <option value="">Choose one</option>
@@ -32,13 +32,13 @@
               <option>Something else</option>
             </select>
           </label>
-          <div class="field-row field-row-tight">
-            <label>Date <input name="date" type="date" required /></label>
-            <label>Approximate start time <input name="time" type="time" required /></label>
-          </div>
         </div>
         <div class="field-row">
-          <label data-show="guests">How many people want henna? <input name="guests" type="number" min="1" inputmode="numeric" /></label>
+          <label>Date <input name="date" type="date" required /></label>
+          <label>Approximate start time <input name="time" type="time" required /></label>
+        </div>
+        <div class="field-row">
+          <label data-show="guests">How many people? <input name="guests" type="number" min="1" inputmode="numeric" /></label>
           <label data-show="coverage">Bridal coverage
             <select name="coverage">
               <option value="">Not sure yet</option>
@@ -59,18 +59,18 @@
           </label>
           <label data-show="venue">City or venue <input name="venue" type="text" /></label>
         </div>
-        <label>Anything else? Designs you like, timing, questions <textarea name="notes" rows="4"></textarea></label>
-        <label>How did you hear about us?
+        <label>Anything else? (optional) <textarea name="notes" rows="3" placeholder="Designs you like, number of people, questions"></textarea></label>
+        <label><span>How did you hear about us? <span class="opt">(optional)</span></span>
           <select name="source">
             <option value="">Choose one</option>
             <option>Google</option><option>Instagram</option><option>A friend</option><option>An event</option><option>Other</option>
           </select>
         </label>
-        <p class="fine">Inspiration photos are welcome: attach them in your text or email.</p>
         <div class="form-actions">
-          <button class="btn btn-primary btn-lg" type="submit" value="text">Send by text message</button>
-          <button class="btn btn-outline btn-lg" type="submit" value="email">Send by email</button>
+          <button class="pill pill-henna" type="submit" value="text">Send by text message</button>
+          <button class="pill pill-soft" type="submit" value="email">Send by email</button>
         </div>
+        <p class="fine">Inspiration photos are welcome: attach them in your text or email.</p>
         <p id="booking-done" class="form-done" hidden>Your message app should open with your request filled in. Just press send. Jasmin replies within 24 hours.</p>
       </form>
       {{ end }}
