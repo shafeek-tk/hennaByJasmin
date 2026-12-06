@@ -308,19 +308,23 @@ p { margin: 0 0 1em; }
 /* Hand-drawn henna arrow pointing at "Book your henna" */
 .book-wrap { position: relative; display: inline-flex; }
 .henna-arrow {
-  position: absolute; right: calc(100% + 4px); bottom: 20px; width: 185px; height: auto;
+  position: absolute; right: calc(100% + 4px); bottom: -6px; width: 185px; height: auto;
   color: var(--brand); overflow: visible; pointer-events: none; z-index: 1;
   --nudge: 7px 0; animation: ha-nudge 2.6s ease-in-out 2.4s infinite;
 }
 .henna-arrow .ha-line { stroke-dasharray: 1; stroke-dashoffset: 1; animation: ha-draw 1.6s ease-out .3s forwards; }
-.henna-arrow .ha-pop { opacity: 0; transform-box: fill-box; transform-origin: center; animation: ha-pop .4s cubic-bezier(.3, 1.6, .5, 1) var(--d, 1s) forwards; }
+.henna-arrow .ha-line { stroke-width: 2; }
+.henna-arrow .ha-tip { stroke-width: 2.4; animation-delay: 1.9s; animation-duration: .45s; }
+.henna-arrow .ha-leaf, .henna-arrow .ha-dot { opacity: 0; transform-box: fill-box; transform-origin: center; animation: ha-pop .4s cubic-bezier(.3, 1.6, .5, 1) var(--d, 1s) forwards; }
+.henna-arrow .ha-leaf { fill: currentColor; stroke: none; }
+.henna-arrow .ha-dot { fill: var(--pop); stroke: none; }
 @keyframes ha-draw { to { stroke-dashoffset: 0; } }
 @keyframes ha-pop { from { opacity: 0; scale: .2; } to { opacity: 1; scale: 1; } }
 @keyframes ha-nudge { 0%, 100% { translate: 0 0; } 50% { translate: var(--nudge); } }
 @media (max-width: 759px) {
   .intro-actions { flex-direction: column; align-items: stretch; gap: .75rem; margin-top: 5rem; }
   .intro-actions .pill, .book-wrap { width: 100%; justify-content: center; box-sizing: border-box; }
-  .henna-arrow { right: auto; left: 6px; bottom: calc(100% + 36px); width: 110px; rotate: 22deg; transform-origin: left bottom; --nudge: 4px 5px; }
+  .henna-arrow { right: auto; left: 6px; bottom: calc(100% + 6px); width: 110px; rotate: 10deg; transform-origin: left bottom; --nudge: 4px 5px; }
 }
 
 /* Google reviews callout */
