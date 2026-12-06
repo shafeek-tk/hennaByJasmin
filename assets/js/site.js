@@ -65,7 +65,6 @@ if (form) {
     if (!form.querySelector("[data-show=venue]").hidden) add("City or venue", "venue");
     add("Notes", "notes");
     add("Heard about you from", "source");
-    if (d.get("terms")) lines.push("I agree to the booking terms.");
     return lines.join("\n");
   };
 

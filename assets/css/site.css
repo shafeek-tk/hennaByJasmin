@@ -301,22 +301,22 @@ p { margin: 0 0 1em; }
 /* Henna frame around "Book your henna" */
 .book-wrap { position: relative; display: inline-flex; }
 .intro .intro-actions { gap: 1rem 2.75rem; margin-top: 2rem; }
-.hf { position: absolute; width: 66px; height: 66px; color: var(--brand); overflow: visible; pointer-events: none; transition: transform .35s ease; }
+.hf { position: absolute; width: 66px; height: 66px; color: var(--brand); overflow: visible; pointer-events: none; transition: transform .6s cubic-bezier(.45, 0, .55, 1); will-change: transform, translate, rotate; backface-visibility: hidden; }
 .hf-tl { left: -30px; top: -32px; }
 .hf-br { right: -30px; bottom: -32px; transform: rotate(180deg); }
 .hf-line { fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; animation: ha-draw 1.4s .5s cubic-bezier(.45, 0, .25, 1) forwards; }
 .hf-l2 { stroke-width: 1.1; animation-delay: .8s; }
 .hf-leaf, .hf-dot { fill: currentColor; opacity: 0; transform-box: fill-box; transform-origin: center; animation: ha-pop .45s var(--d) cubic-bezier(.3, 1.6, .5, 1) forwards; }
-.hf-leaf { animation: ha-pop .45s var(--d) cubic-bezier(.3, 1.6, .5, 1) forwards, hf-wiggle 3.4s calc(var(--d) + .5s) ease-in-out infinite; }
-.hf-dot { animation: ha-pop .45s var(--d) cubic-bezier(.3, 1.6, .5, 1) forwards, hf-twinkle 1.8s calc(var(--d) + .5s) ease-in-out infinite; }
-.hf-tl { animation: hf-float 4s 1.6s ease-in-out infinite; --fx: -3px; --fy: -3px; --fr: -4deg; }
-.hf-br { animation: hf-float 4s 1.6s ease-in-out infinite; --fx: 3px; --fy: 3px; --fr: -4deg; }
+.hf-leaf { animation: ha-pop .45s var(--d) cubic-bezier(.3, 1.6, .5, 1) forwards, hf-wiggle 5s calc(var(--d) + .5s) cubic-bezier(.45, 0, .55, 1) infinite; }
+.hf-dot { animation: ha-pop .45s var(--d) cubic-bezier(.3, 1.6, .5, 1) forwards, hf-twinkle 3s calc(var(--d) + .5s) ease-in-out infinite; }
+.hf-tl { animation: hf-float 6s 1.6s cubic-bezier(.45, 0, .55, 1) infinite; --fx: -2px; --fy: -2px; --fr: -3deg; }
+.hf-br { animation: hf-float 6s 1.6s cubic-bezier(.45, 0, .55, 1) infinite; --fx: 2px; --fy: 2px; --fr: -3deg; }
 .hf-dot { fill: var(--pop); }
 .book-wrap:hover .hf-tl { transform: translate(-3px, -3px); }
 .book-wrap:hover .hf-br { transform: rotate(180deg) translate(-3px, -3px); }
 @keyframes ha-draw { to { stroke-dashoffset: 0; } }
-@keyframes hf-wiggle { 0%, 100% { rotate: 0deg; } 30% { rotate: 6deg; } 70% { rotate: -4deg; } }
-@keyframes hf-twinkle { 0%, 100% { opacity: 1; } 50% { opacity: .3; } }
+@keyframes hf-wiggle { 0%, 100% { rotate: 0deg; } 50% { rotate: 5deg; } }
+@keyframes hf-twinkle { 0%, 100% { opacity: 1; } 50% { opacity: .45; } }
 @keyframes hf-float { 0%, 100% { translate: 0 0; rotate: 0deg; } 50% { translate: var(--fx) var(--fy); rotate: var(--fr); } }
 @keyframes ha-pop { from { opacity: 0; transform: scale(.2); } to { opacity: 1; transform: scale(1); } }
 @media (max-width: 760px) {
@@ -348,5 +348,3 @@ p { margin: 0 0 1em; }
 @media (max-width: 759px) { .gallery.gallery-grid { grid-template-columns: repeat(4, 1fr); gap: 4px; } .gallery-grid .gallery-item { border-radius: 5px; } }
 .booking-form .opt { color: var(--muted); font-size: .8em; }
 .field-row-tight { gap: .75rem; }
-.booking-form label.check { display: flex; align-items: flex-start; gap: .6rem; font-size: .92rem; color: var(--ink-2); cursor: pointer; }
-.booking-form label.check input { width: 18px; height: 18px; min-height: 0; margin: .25rem 0 0; flex: none; accent-color: var(--brand); padding: 0; }
