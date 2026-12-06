@@ -15,13 +15,14 @@ params:
 These terms apply when you use this website or book henna (mehndi) services with **Henna By Jasmin** ("we", "us"), a henna artist based in Bellevue, Washington, serving the Seattle and Bellevue area. By booking with us or messaging us, you agree to these terms.
 
 ## Our services
-We offer natural henna (mehndi) for many kinds of occasions:
+We offer natural henna (also called mehndi) and jagua body art for everyone. Whether it's your first henna or your wedding, we have something for you.
 
+- **Casual and small henna**: a quick, simple design on your hand, wrist, finger, or ankle, just because. Great for first-timers, date nights, vacations, and birthdays. We can also do simple, modern minimalist designs.
 - **Bridal henna**: detailed full bridal designs for hands, arms, and feet, for the bride on her mehndi or wedding day.
 - **Guest and event henna**: henna for guests at weddings, mehndi nights, and sangeets, usually booked by the hour. For larger events, one or more co-artists may join Jasmin.
 - **Party henna**: henna for birthdays, baby showers, bridal showers, and other parties.
 - **Festival henna**: designs for Karwa Chauth, Eid, Diwali, Teej, and other celebrations.
-- **Minimalistic designs**: simple, modern, quick designs for everyday wear or a small occasion.
+- **Jagua (dark, black-look) designs**: a natural, plant-based gel from the jagua fruit that leaves a blue-black stain lasting about 1 to 2 weeks, for people who want a tattoo-like look.
 - **Individual and custom designs**: one-on-one appointments, or a design made to your own idea or theme.
 - **Community and corporate events**: henna booths for cultural events, school and company events, and performances.
 
@@ -42,7 +43,9 @@ To get a quote, tell us the type of service, the date, the location, and how man
 
 ## About our henna
 - Henna leaves a temporary stain that usually lasts 1 to 3 weeks. It is not a tattoo and is not permanent.
-- Our paste is 100% natural: henna powder, sugar, and essential oils. It contains no PPD (para-phenylenediamine) or other harmful chemicals. We do not use "black henna."
+- Our henna paste is 100% natural: henna powder, sugar, and essential oils. It contains no PPD (para-phenylenediamine) or other harmful chemicals.
+- We never use so-called "black henna," which contains PPD. Our dark designs use natural jagua instead.
+- Jagua is a different natural product from henna. Like henna, it can rarely cause a reaction, so tell us about any allergies and ask for a patch test if you're unsure.
 - Henna stain color and how long it lasts vary from person to person and depend on aftercare. We can't guarantee a specific result.
 
 ## Henna safety and skin reactions
