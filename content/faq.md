@@ -22,7 +22,7 @@ faq:
   - q: "Do you travel?"
     a: "Yes, across the Seattle area. Travel charges may apply depending on the location."
   - q: "How far ahead should I book?"
-    a: "Brides should book as soon as they have a date. Festival weeks fill quickly, so book a few weeks ahead. Small studio sessions are often available the same week."
+    a: "Brides should book as soon as they have a date. Festival weeks fill quickly, so book a few weeks ahead. Small sessions at Jasmin's home in Bellevue are often available the same week."
   - q: "How much does it cost?"
     a: "Every booking is different. Send a request with your date, occasion and number of people, and Jasmin will reply with a personal quote."
   - q: "Can I get henna if I have allergies or sensitive skin?"

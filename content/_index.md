@@ -1,7 +1,7 @@
 ---
 title: Henna by Jasmin
 seo_title: "Henna Artist in Bellevue & Seattle | Henna by Jasmin"
-description: "Natural henna and jagua for brides, parties, festivals and everyday. Rated 5.0 from 143 Google reviews. Studio in Bellevue; travel across Seattle."
+description: "Natural henna and jagua for brides, parties, festivals and everyday. Rated 5.0 from 143 Google reviews. Based at Jasmin's home in Bellevue; travel across Seattle."
 hero_image: main_trial_2.jpeg
 recent:
   - { from: bridal-henna, src: IMG_0963.jpg }

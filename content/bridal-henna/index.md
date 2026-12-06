@@ -165,7 +165,7 @@ Jasmin designs every bridal set around you: your style, your outfit, the motifs 
 ## What to expect
 
 - **Consultation:** share your date, inspiration photos and how far up the arms and feet you'd like the design.
-- **Application:** one to two days before the wedding, at the Bellevue studio or at your home or venue.
+- **Application:** one to two days before the wedding, at Jasmin's place in Bellevue or at your venue or home.
 - **The stain:** starts bright orange and deepens to a rich brown over 24 to 48 hours. Aftercare tips come with every booking.
 - **Guests:** add henna for your bridal party, family and guests at the mehndi night.
 

@@ -17,6 +17,7 @@
           <label>Your name <input name="name" type="text" autocomplete="name" required /></label>
           <label>Phone <input name="phone" type="tel" autocomplete="tel" required /></label>
         </div>
+        <label><span>Email <span class="opt">(optional)</span></span> <input name="email" type="email" autocomplete="email" /></label>
         <div class="field-row">
           <label>Occasion
             <select name="occasion" required>
@@ -31,7 +32,10 @@
               <option>Something else</option>
             </select>
           </label>
-          <label>Date <input name="date" type="date" required /></label>
+          <div class="field-row field-row-tight">
+            <label>Date <input name="date" type="date" required /></label>
+            <label>Approximate start time <input name="time" type="time" required /></label>
+          </div>
         </div>
         <div class="field-row">
           <label data-show="guests">How many people want henna? <input name="guests" type="number" min="1" inputmode="numeric" /></label>
@@ -49,8 +53,8 @@
           <label>Where?
             <select name="where" required>
               <option value="">Choose one</option>
-              <option>At the Bellevue studio</option>
-              <option>At my home or venue</option>
+              <option>At Jasmin's place in Bellevue</option>
+              <option>At your venue or home</option>
             </select>
           </label>
           <label data-show="venue">City or venue <input name="venue" type="text" /></label>
@@ -62,7 +66,8 @@
             <option>Google</option><option>Instagram</option><option>A friend</option><option>An event</option><option>Other</option>
           </select>
         </label>
-        <p class="fine">By sending a request you agree to our <a href="{{ "terms/" | relURL }}">Terms of Service</a>. Inspiration photos are welcome: attach them in your text or email.</p>
+        <label class="check"><input name="terms" type="checkbox" value="yes" required /> <span>I agree to the <a href="{{ "terms/" | relURL }}" target="_blank" rel="noopener">booking terms</a></span></label>
+        <p class="fine">Inspiration photos are welcome: attach them in your text or email.</p>
         <div class="form-actions">
           <button class="btn btn-primary btn-lg" type="submit" value="text">Send by text message</button>
           <button class="btn btn-outline btn-lg" type="submit" value="email">Send by email</button>

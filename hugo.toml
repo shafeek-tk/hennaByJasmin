@@ -19,7 +19,7 @@ disableKinds = ["taxonomy", "term", "RSS"]
 
 [params]
   title = "Henna by Jasmin"
-  description = "Natural henna and jagua for brides, parties, festivals and everyday. Rated 5.0 from 143 Google reviews. Studio in Bellevue; travel across Seattle."
+  description = "Natural henna and jagua for brides, parties, festivals and everyday. Rated 5.0 from 143 Google reviews. Based at Jasmin's home in Bellevue; travel across Seattle."
   defaultTheme = "light"
 
   # Contact details: change them here and every page updates.

@@ -2,7 +2,7 @@
 linkTitle: "Simple & Minimal"
 title: Simple & Minimal Henna
 seo_title: "Simple & Minimal Henna in Bellevue | Henna by Jasmin"
-description: "A small henna design just because: fingers, wrist or ankle. Clean, modern and perfect for first-timers. Quick studio sessions in Bellevue."
+description: "A small henna design just because: fingers, wrist or ankle. Clean, modern and perfect for first-timers. Quick sessions at Jasmin's home in Bellevue."
 lead: "Not every henna needs a wedding. A small, simple design on a finger, wrist or ankle, just because."
 card_text: "One small design, just because. Great for first-timers."
 featured_image: IMG_1156.jpg
@@ -14,7 +14,7 @@ sort_by: Name
 sort_order: desc
 faq:
   - q: "How long does a small design take?"
-    a: "Usually a short session. Small designs are perfect for a quick visit to the Bellevue studio."
+    a: "Usually a short session. Small designs are perfect for a quick visit to Jasmin's home in Bellevue."
   - q: "I've never had henna. Is this a good start?"
     a: "Yes. A small design is the perfect first try. The paste is natural, and the stain fades gently over one to three weeks."
 build:
@@ -68,6 +68,6 @@ Clean lines, a little flower, a vine along your finger, a crescent moon on your 
 
 ## Good to know
 
-- Sessions are at the Bellevue studio, often the same week.
+- Sessions are at Jasmin's home in Bellevue, often the same week.
 - The stain lasts one to three weeks and fades gently.
 - Bring a photo of something you like, or let Jasmin suggest a design.

@@ -43,7 +43,7 @@ if (form) {
     const o = occasion.value;
     form.querySelector("[data-show=guests]").hidden = o === "" || o === "Bridal" || o === "Just for me";
     form.querySelector("[data-show=coverage]").hidden = o !== "Bridal";
-    form.querySelector("[data-show=venue]").hidden = where.value !== "At my home or venue";
+    form.querySelector("[data-show=venue]").hidden = where.value !== "At your venue or home";
   };
   occasion.addEventListener("change", sync);
   where.addEventListener("change", sync);
@@ -55,14 +55,17 @@ if (form) {
     const add = (label, key) => { const v = (d.get(key) || "").toString().trim(); if (v) lines.push(`${label}: ${v}`); };
     add("Name", "name");
     add("Phone", "phone");
+    add("Email", "email");
     add("Occasion", "occasion");
     add("Date", "date");
+    add("Approximate start time", "time");
     if (!form.querySelector("[data-show=guests]").hidden) add("People getting henna", "guests");
     if (!form.querySelector("[data-show=coverage]").hidden) add("Bridal coverage", "coverage");
     add("Where", "where");
     if (!form.querySelector("[data-show=venue]").hidden) add("City or venue", "venue");
     add("Notes", "notes");
     add("Heard about you from", "source");
+    if (d.get("terms")) lines.push("I agree to the booking terms.");
     return lines.join("\n");
   };
 

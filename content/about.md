@@ -8,7 +8,7 @@ params:
   theme: light
 ---
 
-Hi, I'm Jasmin, the artist behind Henna by Jasmin (also known as Jazz Henna). I work from my studio in Bellevue, Washington, and travel to weddings, parties and events across the Seattle area.
+Hi, I'm Jasmin, the artist behind Henna by Jasmin (also known as Jazz Henna). I work from my home in Bellevue, Washington, and travel to weddings, parties and events across the Seattle area.
 
 ## Natural, always
 
