@@ -2,18 +2,19 @@
 const toggle = document.getElementById("menu-toggle");
 const nav = document.getElementById("site-nav");
 if (toggle && nav) {
-  toggle.addEventListener("click", () => {
-    const open = toggle.getAttribute("aria-expanded") === "true";
-    toggle.setAttribute("aria-expanded", String(!open));
-    toggle.setAttribute("aria-label", open ? "Open menu" : "Close menu");
-    document.body.classList.toggle("nav-open", !open);
+  const header = document.querySelector(".site-header");
+  const setOpen = (open) => {
+    if (open && header) document.documentElement.style.setProperty("--header-h", header.getBoundingClientRect().bottom + "px");
+    toggle.setAttribute("aria-expanded", String(open));
+    toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    document.body.classList.toggle("nav-open", open);
+  };
+  toggle.addEventListener("click", () => setOpen(toggle.getAttribute("aria-expanded") !== "true"));
+  nav.addEventListener("click", (e) => { if (e.target.closest("a")) setOpen(false); });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && document.body.classList.contains("nav-open")) { setOpen(false); toggle.focus(); }
   });
-  nav.addEventListener("click", (e) => {
-    if (e.target.closest("a")) {
-      toggle.setAttribute("aria-expanded", "false");
-      document.body.classList.remove("nav-open");
-    }
-  });
+  matchMedia("(min-width: 901px)").addEventListener("change", (m) => { if (m.matches) setOpen(false); });
 }
 
 // Analytics: track contact clicks as GA4 events

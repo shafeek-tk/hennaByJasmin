@@ -36,7 +36,7 @@
   </div>
 </section>
 
-<section class="albums" aria-label="Albums">
+<section class="albums" id="albums" aria-label="Albums">
   <div class="wrap album-grid">
     {{ range (where site.RegularPages "Params.service" true).ByWeight }}
       {{ $page := . }}
