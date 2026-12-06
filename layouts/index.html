@@ -7,7 +7,6 @@
     <p class="intro-text">Natural henna in Bellevue &amp; across Seattle.</p>
     <div class="intro-actions">
       <span class="book-wrap">
-        <span class="hf-ring" aria-hidden="true"></span>
         {{ range (slice "tl" "br") }}
         <svg class="hf hf-{{ . }}" viewBox="0 0 60 60" aria-hidden="true" focusable="false">
           <path class="hf-line" pathLength="1" d="M8 44 C4 26 14 10 32 6 C40 4 46 8 44 14 C42 19 36 17 37 13"/>
@@ -89,7 +88,7 @@
         <span class="g-stars g-stars-lg" role="img" aria-label="{{ site.Params.rating }} out of 5 stars">★★★★★</span>
         <span class="g-based">Based on {{ site.Params.reviewCount }} reviews</span>
       </div>
-      <a class="g-btn" href="{{ site.Params.googleReviewsUrl }}" target="_blank" rel="noopener">See all reviews</a>
+      <a class="pill pill-soft g-btn" href="{{ site.Params.googleReviewsUrl }}" target="_blank" rel="noopener">See all reviews</a>
     </div>
   </div>
 </section>
