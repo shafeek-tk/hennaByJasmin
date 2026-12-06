@@ -1,4 +1,5 @@
 ---
+linkTitle: "Jagua"
 title: Jagua Designs
 seo_title: "Jagua (Natural Black) Designs in Seattle | Henna by Jasmin"
 description: "A tattoo-like blue-black look from the natural jagua fruit, lasting about 1 to 2 weeks. Never black henna, never PPD. Bellevue and Seattle."

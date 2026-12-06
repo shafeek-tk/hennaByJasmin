@@ -1,12 +1,12 @@
 {{ define "main" }}
-<section class="page-hero page-hero-small">
+<section class="album-head">
   <div class="wrap">
     <h1>{{ .Title }}</h1>
-    {{ with .Params.lead }}<p class="lead">{{ . }}</p>{{ end }}
   </div>
 </section>
-<section class="section section-tight">
-  <div class="wrap prose-wrap">
+<section class="album-notes">
+  <div class="wrap notes-wrap">
+    {{ with .Params.lead }}<p class="notes-lead">{{ . }}</p>{{ end }}
     <div class="prose">{{ .Content }}</div>
   </div>
 </section>

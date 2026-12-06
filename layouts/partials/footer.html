@@ -1,38 +1,18 @@
 <footer class="site-footer">
-  <div class="wrap footer-grid">
-    <div class="footer-brand">
-      <a class="brand" href="{{ "/" | relURL }}">
-        {{ partial "logo.html" . }}
-        <span class="brand-name">Henna <em>by</em> Jasmin</span>
-      </a>
-      <p>Natural henna and jagua for brides, parties, festivals and everyday. Studio in {{ site.Params.city }}, {{ site.Params.region }}; serving Seattle and the Eastside.</p>
-      {{ partial "social-icons.html" . }}
-    </div>
-    <div>
-      <h2 class="footer-title">Services</h2>
-      <ul>
-        {{ range first 5 site.Menus.main }}<li><a href="{{ .URL }}">{{ .Name }}</a></li>{{ end }}
-      </ul>
-    </div>
-    <div>
-      <h2 class="footer-title">Get in touch</h2>
-      <ul>
-        <li><a href="{{ "book/" | relURL }}">Request a booking</a></li>
-        <li><a href="tel:{{ site.Params.phone }}">Call {{ site.Params.phoneDisplay }}</a></li>
-        <li><a href="sms:{{ site.Params.phone }}">Text {{ site.Params.phoneDisplay }}</a></li>
-        <li><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></li>
-      </ul>
-    </div>
-    <div>
-      <h2 class="footer-title">More</h2>
-      <ul>
-        <li><a href="{{ "about/" | relURL }}">About Jasmin</a></li>
-        <li><a href="{{ "faq/" | relURL }}">FAQ and aftercare</a></li>
-        {{ range site.Menus.footer }}<li><a href="{{ .URL }}">{{ .Name }}</a></li>{{ end }}
-      </ul>
-    </div>
-  </div>
-  <div class="wrap footer-legal">
-    <p>&copy; {{ now.Year }} Henna by Jasmin. {{ site.Copyright }}</p>
+  <div class="wrap footer-inner">
+    <div class="ornament ornament-sm" aria-hidden="true">{{ partial "flourish.html" . }}</div>
+    {{ partial "social-icons.html" . }}
+    <p class="footer-contact">
+      <a href="tel:{{ site.Params.phone }}">{{ site.Params.phoneDisplay }}</a>
+      <span aria-hidden="true">·</span>
+      <a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a>
+      <span aria-hidden="true">·</span>
+      <span>Studio in {{ site.Params.city }}, {{ site.Params.region }}</span>
+    </p>
+    <ul class="footer-links">
+      {{ range site.Menus.footer }}<li><a href="{{ .URL }}">{{ .Name }}</a></li>{{ end }}
+      <li><a href="{{ site.Params.googleReviewsUrl }}" target="_blank" rel="noopener">{{ site.Params.rating }} ★ on Google</a></li>
+    </ul>
+    <p class="footer-legal">&copy; {{ now.Year }} Henna by Jasmin</p>
   </div>
 </footer>

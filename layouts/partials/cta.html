@@ -1,10 +1,21 @@
-<section class="cta-band">
-  <div class="wrap cta-inner">
-    <h2>{{ .title | default "Planning a wedding, party or festival?" }}</h2>
-    <p>{{ .text | default "Tell Jasmin your date and occasion. She'll reply within 24 hours with ideas and a personal quote." }}</p>
-    <div class="cta-actions">
-      <a class="btn btn-gold" href="{{ "book/" | relURL }}">Request a booking</a>
-      <a class="btn btn-outline-light" href="sms:{{ site.Params.phone }}">Text {{ site.Params.phoneDisplay }}</a>
+<section class="cta">
+  <div class="wrap">
+    <div class="cta-card">
+      <div class="cta-art" aria-hidden="true">{{ partial "mandala.html" . }}</div>
+      <div class="cta-pics" aria-hidden="true">
+        {{ range $i, $r := first 3 (site.Home.Params.recent | default slice) }}
+          {{ with site.GetPage $r.from }}{{ with .Resources.GetMatch $r.src }}
+            {{ $t := (.Filter images.AutoOrient).Fill "200x200 Center webp q75" }}
+            <img src="{{ $t.RelPermalink }}" width="100" height="100" alt="" loading="lazy" />
+          {{ end }}{{ end }}
+        {{ end }}
+      </div>
+      <h2>{{ .title | default "Got a date? Let's make it <em>beautiful</em>." | safeHTML }}</h2>
+      <p>{{ .text | default "Tell Jasmin your occasion. She replies within 24 hours with ideas and a quote." }}</p>
+      <div class="intro-actions">
+        <a class="pill pill-light" href="{{ "book/" | relURL }}">Request a booking <svg class="arr" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="pill pill-ghost" href="sms:{{ site.Params.phone }}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4h12a1.5 1.5 0 0 1 1.5 1.5v7A1.5 1.5 0 0 1 16 14H8l-4 3v-3a1.5 1.5 0 0 1-1.5-1.5v-7A1.5 1.5 0 0 1 4 4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg> Text {{ site.Params.phoneDisplay }}</a>
+      </div>
     </div>
   </div>
 </section>

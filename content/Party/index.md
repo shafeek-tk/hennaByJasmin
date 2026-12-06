@@ -1,4 +1,5 @@
 ---
+linkTitle: "Parties & Events"
 title: Party & Event Henna
 seo_title: "Henna for Parties & Events in Seattle | Henna by Jasmin"
 description: "Henna for birthdays, baby showers, sangeets, school and company events across Seattle and Bellevue. Jasmin and co-artists can cover large guest lists."

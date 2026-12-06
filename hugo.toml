@@ -50,31 +50,31 @@ disableKinds = ["taxonomy", "term", "RSS"]
     pageRef = "/bridal-henna"
     weight = 10
   [[menus.main]]
-    name = "Parties & Events"
+    name = "Parties"
     pageRef = "/party"
     weight = 20
   [[menus.main]]
-    name = "Simple & Minimal"
+    name = "Minimal"
     pageRef = "/minimalistic"
     weight = 30
   [[menus.main]]
-    name = "Festivals"
+    name = "Festival"
     pageRef = "/festival-henna"
     weight = 40
-  [[menus.main]]
-    name = "Jagua"
-    pageRef = "/jagua"
-    weight = 50
   [[menus.main]]
     name = "About"
     pageRef = "/about"
     weight = 60
   [[menus.main]]
-    name = "FAQ"
-    pageRef = "/faq"
+    name = "Contact"
+    pageRef = "/contact"
     weight = 70
 
   [[menus.footer]]
-    name = "Contact"
-    pageRef = "/contact"
-    weight = 1
+    name = "Jagua"
+    pageRef = "/jagua"
+    weight = 10
+  [[menus.footer]]
+    name = "FAQ & aftercare"
+    pageRef = "/faq"
+    weight = 20

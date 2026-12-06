@@ -3,7 +3,7 @@
   <div class="wrap">
     <h1>{{ .Title }}</h1>
     {{ with .Params.lead }}<p class="lead">{{ . }}</p>{{ end }}
-    <div class="hero-actions"><a class="btn btn-primary btn-lg" href="{{ "book/" | relURL }}">Request a booking</a></div>
+    <p><a class="text-link" href="{{ "book/" | relURL }}">Request a date</a></p>
   </div>
 </section>
 <section class="section section-tight">
