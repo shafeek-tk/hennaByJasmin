@@ -1,14 +1,19 @@
 ---
-description: Henna Designer in Bellevue, Washington.
-#lastmod: 2023-07-05
-title: Henna By Jasmin
-featured_image: main_trial_2.jpeg # default: first image in this directory
-# featured_image on the home page is used for OpenGraph cards, etc.
-menus:
+title: Henna by Jasmin
+seo_title: "Henna Artist in Bellevue & Seattle | Henna by Jasmin"
+description: "Natural henna and jagua for brides, parties, festivals and everyday. Rated 5.0 from 143 Google reviews. Studio in Bellevue; travel across Seattle."
+hero_image: main_trial_2.jpeg
+recent:
+  - { from: bridal-henna, src: IMG_0963.jpg }
+  - { from: minimalistic, src: IMG_1156.jpg }
+  - { from: bridal-henna, src: IMG_9623.jpg }
+  - { from: party, src: IMG_9597.jpg }
+  - { from: bridal-henna, src: IMG_8076.jpg }
+  - { from: minimalistic, src: IMG_8392.jpg }
+  - { from: party, src: IMG_2933.jpg }
+  - { from: bridal-henna, src: IMG_6496.jpg }
+build:
+  publishResources: false
 params:
   theme: light
-  main:
-    name: Home
-    weight: -1
-# sub-galleries on list pages are sorted by date and weight (descending)
 ---

@@ -1,18 +1,14 @@
 {{ define "main" }}
-  {{ partial "title.html" . }}
-  <section class="prose">
-    {{ .Content }}
-  </section>
-  <section>
-    <nav class="categories">
-      <ul>
-        <li><a href="/">Home</a></li>
-        <li><a href="/bridal-henna">Bridal</a></li>
-        <li><a href="/minimalistic">Minimalistic</a></li>
-        <li><a href="/party">Party</a></li>
-        <li><a href="/contact">Contact us</a></li>
-        <li><a href="/about">About us</a></li>
-      </ul>
-    </nav>
-  </section>
+<section class="page-hero page-hero-small">
+  <div class="wrap">
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.lead }}<p class="lead">{{ . }}</p>{{ end }}
+  </div>
+</section>
+<section class="section section-tight">
+  <div class="wrap prose-wrap">
+    <div class="prose">{{ .Content }}</div>
+  </div>
+</section>
+{{ if not .Params.private }}{{ partial "cta.html" (dict) }}{{ end }}
 {{ end }}

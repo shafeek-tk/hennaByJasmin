@@ -1,0 +1,20 @@
+{{ define "main" }}
+<section class="page-hero page-hero-small">
+  <div class="wrap">
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.lead }}<p class="lead">{{ . }}</p>{{ end }}
+  </div>
+</section>
+<section class="section section-tight">
+  <div class="wrap prose-wrap">
+    <h2 class="section-title">Common questions</h2>
+    {{ partial "faq-list.html" .Params.faq }}
+  </div>
+</section>
+<section class="section section-tint">
+  <div class="wrap prose-wrap">
+    <div class="prose">{{ .Content }}</div>
+  </div>
+</section>
+{{ partial "cta.html" (dict "title" "Still have a question?" "text" "Send a message and Jasmin will get back to you within 24 hours.") }}
+{{ end }}

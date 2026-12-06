@@ -1,6 +1,15 @@
 {{ define "main" }}
-  <hgroup>
-    <h1>404</h1>
-    <p>{{ T "pageNotFound" }}</p>
-  </hgroup>
+<section class="page-hero">
+  <div class="wrap">
+    <h1>We couldn't find that page</h1>
+    <p class="lead">It may have moved. Here are the most popular places to go next.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="{{ "book/" | relURL }}">Request a booking</a>
+      <a class="btn btn-outline" href="{{ "/" | relURL }}">Home</a>
+    </div>
+    <ul class="pill-list">
+      {{ range site.Menus.main }}<li><a href="{{ .URL }}">{{ .Name }}</a></li>{{ end }}
+    </ul>
+  </div>
+</section>
 {{ end }}

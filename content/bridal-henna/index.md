@@ -1,10 +1,173 @@
 ---
-description: Celebrate your special day with exquisite bridal henna, intricately designed to enhance your beauty. Our skilled artists create stunning, personalized patterns that reflect your unique style and cultural traditions.
 title: Bridal Henna
-#type: gallery
-weight: 2
-featured_image: henna_main.png
-# categories: ["bridal Henna"]
+seo_title: "Bridal Henna in Seattle & Bellevue | Henna by Jasmin"
+description: "Detailed bridal mehndi for hands, arms and feet, made with 100% natural henna. Trials, guest henna and mehndi nights across Seattle and Bellevue."
+lead: "Your bridal henna should feel like yours: designed around your style, your outfit and the details you want hidden in the pattern."
+card_text: "Detailed, made-for-you mehndi for your wedding and mehndi night."
+featured_image: 2023-11-19_09-49-13_163.jpeg
+card_image: IMG_0963.jpg
+service: true
+weight: 1
+aliases:
+  - /featured-album/
+  - /bridal/
+faq:
+  - q: "When should I book my bridal henna?"
+    a: "As early as you can. Wedding season dates fill months ahead, so send a request as soon as you have your date."
+  - q: "When should the henna be applied?"
+    a: "One to two days before the wedding. The stain darkens for 24 to 48 hours, so it is at its richest on the day."
+  - q: "Can you do henna for my guests too?"
+    a: "Yes. Jasmin can do guest henna at your mehndi night or sangeet, and for larger events co-artists can join her."
+  - q: "Can I add names or personal details to my design?"
+    a: "Yes. Initials, names, dates and small symbols can be hidden in the pattern. Bring your ideas to the consultation."
+build:
+  publishResources: false
 params:
   theme: light
+resources:
+  - src: "2023-11-19_09-49-13_163.jpeg"
+    title: "Bride in a silver lehenga raising her hennaed hand toward the camera, seated in a garden"
+  - src: "2024-07-05_18-57-23_550.jpg"
+    title: "Bridal henna to the elbows with arches, lattice bands and dark fingertips"
+  - src: "2024-07-19_12-56-46_485.jpg"
+    title: "Bridal henna on both palms with a large central flower and fine detail to the wrists"
+  - src: "9G6A8864.jpg"
+    title: "Bridal henna on both hands against a blue and white floral outfit"
+  - src: "IMG_0026.jpg"
+    title: "Bridal henna on the feet with a lotus medallion, anklet bands and lace detail"
+  - src: "IMG_0110.jpg"
+    title: "Bridal henna to the elbows with sunburst bands, checks and paisleys"
+  - src: "IMG_0204.jpg"
+    title: "Bridal henna on both feet with peacock motifs, on green grass"
+  - src: "IMG_0220.jpg"
+    title: "Bridal henna on both hands with a tree, birds and wrist bands"
+  - src: "IMG_0242.jpg"
+    title: "Bridal henna on both feet with paisley medallions and fine dotted toes"
+  - src: "IMG_0259.jpg"
+    title: "Bridal henna to the elbows with lattice and a dark paisley in each palm"
+  - src: "IMG_0265.jpg"
+    title: "Bride at her mehndi night showing her henna in front of a marigold backdrop"
+  - src: "IMG_0950.jpg"
+    title: "Bridal henna to the elbows with portrait panels and lattice, on a blue striped cloth"
+  - src: "IMG_0963.jpg"
+    title: "Rich, dark bridal henna to the elbows with flowers and checks, beside pink tulips"
+  - src: "IMG_1210.jpg"
+    title: "Bridal henna to the elbows with peacocks, arches and fine fill work"
+  - src: "IMG_1423.jpg"
+    title: "Bridal henna to the elbows with lattice and dome motifs, on a pink cloth"
+  - src: "IMG_2321.jpg"
+    title: "Bridal henna to the elbows with checks, flowers and dark fingertips"
+  - src: "IMG_3155.jpg"
+    title: "Bridal henna on both hands with a bold central mandala and kalash bands"
+  - src: "IMG_3163.jpg"
+    title: "Bridal henna on crossed hands with a scalloped flower design to the forearm"
+  - src: "IMG_3231.jpg"
+    title: "Bridal henna on both palms with a mandala and white-outlined petals"
+  - src: "IMG_3358.jpg"
+    title: "Bridal henna to the elbows with lattice and flowers, on red with marigolds"
+  - src: "IMG_3364.jpg"
+    title: "Bridal henna on one arm with fine lattice and flowers, on red with marigolds"
+  - src: "IMG_3384.jpg"
+    title: "Bridal henna to the elbows with a cross-hatched lattice and rose motifs"
+  - src: "IMG_3711.jpg"
+    title: "Bridal henna to the elbows with checks and arches, against a green outfit"
+  - src: "IMG_3971.jpg"
+    title: "Bridal henna to the elbows with dome arches and dark fingertips"
+  - src: "IMG_3986.jpg"
+    title: "Bridal henna on both palms with a couple portrait and lotus details"
+  - src: "IMG_4062.jpg"
+    title: "Bridal henna to the elbows with lace bands and a scalloped border, among green leaves"
+  - src: "IMG_4211.jpg"
+    title: "Bridal henna to the elbows with checks and arches, over a navy outfit"
+  - src: "IMG_4218.jpg"
+    title: "Bridal henna on both hands with geometric blocks and flower bands"
+  - src: "IMG_4225.jpg"
+    title: "Bride hiding her face behind her hennaed hands in front of a marigold backdrop"
+  - src: "IMG_4585.jpg"
+    title: "Bridal henna on both palms with paisleys, flowers and fine fill, among leaves"
+  - src: "IMG_4591.jpg"
+    title: "Henna on both hands with flowing paisleys and lace, against autumn leaves"
+  - src: "IMG_4769.jpg"
+    title: "Bridal henna on both hands with arches and lattice, on a woven mat"
+  - src: "IMG_4774.jpg"
+    title: "Bridal henna on both hands with roses and paisleys, on a woven mat"
+  - src: "IMG_4836.jpg"
+    title: "Henna on both hands with arched cuffs, dots and dark fingertips"
+  - src: "IMG_4841.jpg"
+    title: "Henna on crossed hands with lattice cuffs and flower vines"
+  - src: "IMG_4887.jpg"
+    title: "Bridal henna on both palms with a lattice centre and bold borders"
+  - src: "IMG_4942.jpg"
+    title: "Henna on both hands with dotted flowers and lattice, beside pink tulips"
+  - src: "IMG_5467.jpg"
+    title: "Henna on both hands with a peacock feather, flowers and checks"
+  - src: "IMG_5577.jpg"
+    title: "Bridal henna to the elbows with temple domes, lattice and dark fingertips"
+  - src: "IMG_6455.jpg"
+    title: "Bridal henna to the elbows with lattice and a circular band, beside flowers"
+  - src: "IMG_6496.jpg"
+    title: "Smiling bride in a white outfit holding her hennaed hands to her face, outdoors"
+  - src: "IMG_6497.jpg"
+    title: "Black and white portrait of a bride covering her face with a hennaed hand"
+  - src: "IMG_6498.jpg"
+    title: "Bride in a pale green outfit showing bridal henna on crossed arms"
+  - src: "IMG_6499.jpg"
+    title: "Bride showing the backs of her hands with lace and flower henna to the forearm"
+  - src: "IMG_6864.jpg"
+    title: "Bridal henna on both feet with arches, checks and a lotus on each foot"
+  - src: "IMG_6947.jpg"
+    title: "Bridal henna on both feet with dome arches and lattice to the ankles"
+  - src: "IMG_7045.jpg"
+    title: "Henna on both hands with a scalloped heart flower and lace fill"
+  - src: "IMG_7261.jpg"
+    title: "Henna on one palm with a white-outlined mandala and vine, Arabic style"
+  - src: "IMG_7775.jpg"
+    title: "Bridal henna on crossed arms with checks, bands and flowers"
+  - src: "IMG_8076.jpg"
+    title: "Bridal henna on both feet with a mandala, sunburst bands and red toes"
+  - src: "IMG_8370.jpg"
+    title: "Henna on both hands with a mandala and lace, on a wooden deck with flowers"
+  - src: "IMG_9222.jpg"
+    title: "Henna on both hands with a diamond lattice and gold-tinted flowers"
+  - src: "IMG_9245.jpg"
+    title: "Henna on crossed hands with geometric bands and flowers"
+  - src: "IMG_9623.jpg"
+    title: "Bridal henna on both palms with a large mandala to the wrist, among red leaves"
+  - src: "bridal_1.png"
+    title: "Smiling bride in a white dupatta showing dark henna on both hands"
+  - src: "hemnna_main_2.jpeg"
+    title: "Hennaed hands with a heart-shaped flower over red embroidered fabric"
+  - src: "henna_3.jpg"
+    title: "Bridal henna to the elbows with arches and lattice, among green leaves"
+  - src: "henna_main.png"
+    title: "Bridal henna to the elbows with dome arches, peacocks and checks, on grass"
+  - src: "latest_bride.jpeg"
+    title: "Bride in a white gown with fine henna on her wrist and hand"
+  - src: "latest_bride_2.jpeg"
+    title: "Bride in a white gown with henna on her hands and feet, holding a bouquet"
+  - src: "latest_bride_3.jpeg"
+    title: "Bride in a blush outfit and bangles showing a mandala on each palm"
+  - src: "latest_henna_3.png"
+    title: "Bride and groom's hands with dark bridal henna on her palms"
+  - src: "latest_henna_4.jpeg"
+    title: "Bride's hands with lace henna resting on a white gown"
+  - src: "latest_henna_5.png"
+    title: "Bride in a white gown with henna on the back of her hand, beside flowers"
+  - src: "main_henna.jpg"
+    title: "Woman hiding her face behind hands with mandala henna and red nails, outdoors"
 ---
+
+## Made for your day
+
+Jasmin designs every bridal set around you: your style, your outfit, the motifs you love and the details you want hidden in the pattern. Most bridal designs cover the hands and arms, often to the elbow, plus the feet.
+
+## What to expect
+
+- **Consultation:** share your date, inspiration photos and how far up the arms and feet you'd like the design.
+- **Application:** one to two days before the wedding, at the Bellevue studio or at your home or venue.
+- **The stain:** starts bright orange and deepens to a rich brown over 24 to 48 hours. Aftercare tips come with every booking.
+- **Guests:** add henna for your bridal party, family and guests at the mehndi night.
+
+## What affects your quote
+
+The size and detail of the design, how far up the arms and feet it goes, the number of guests, and travel to your location. Send a request and Jasmin will reply with a personal quote.

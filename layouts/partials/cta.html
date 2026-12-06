@@ -1,0 +1,10 @@
+<section class="cta-band">
+  <div class="wrap cta-inner">
+    <h2>{{ .title | default "Planning a wedding, party or festival?" }}</h2>
+    <p>{{ .text | default "Tell Jasmin your date and occasion. She'll reply within 24 hours with ideas and a personal quote." }}</p>
+    <div class="cta-actions">
+      <a class="btn btn-gold" href="{{ "book/" | relURL }}">Request a booking</a>
+      <a class="btn btn-outline-light" href="sms:{{ site.Params.phone }}">Text {{ site.Params.phoneDisplay }}</a>
+    </div>
+  </div>
+</section>

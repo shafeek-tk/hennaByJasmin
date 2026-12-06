@@ -1,11 +1,80 @@
-baseURL = 'https://hennabyjasmin.com/'
+baseURL = 'https://www.hennabyjasmin.com/'
 languageCode = 'en-us'
-title = 'Henna By Jasmin'
+title = 'Henna by Jasmin'
 theme = "gallery"
 timeout = "300s"  # 5 minutes in seconds
+copyright = 'Henna by Jasmin and Jazz Henna are trade names of the owner, based in Bellevue, Washington.'
+
+# No category or tag pages: they only produced empty, indexable pages.
+disableKinds = ["taxonomy", "term", "RSS"]
+
+[outputs]
+  home = ["HTML"]
+  section = ["HTML"]
+  page = ["HTML"]
+
+[imaging]
+  quality = 80
+  resampleFilter = "Lanczos"
 
 [params]
+  title = "Henna by Jasmin"
+  description = "Natural henna and jagua for brides, parties, festivals and everyday. Rated 5.0 from 143 Google reviews. Studio in Bellevue; travel across Seattle."
+  defaultTheme = "light"
+
+  # Contact details: change them here and every page updates.
+  phone = "+14254426652"
+  phoneDisplay = "(425) 442-6652"
+  email = "jazzhennna@gmail.com"
+  city = "Bellevue"
+  region = "WA"
+  postalCode = "98007"
+  areaServed = ["Bellevue", "Seattle", "Redmond", "Kirkland", "Sammamish", "Issaquah", "Bothell"]
+
+  # Google rating shown on the site. Update it when the Google profile changes.
+  rating = "5.0"
+  reviewCount = 143
+  googleReviewsUrl = "https://www.google.com/maps/search/?api=1&query=Henna+by+Jasmin+Bellevue+WA"
+
+  # Paste the Tally form ID here (the part after tally.so/r/) to embed it on /book/.
+  # While it is empty, /book/ shows a built-in form that sends the request by text or email.
+  tallyFormId = ""
+
   [params.socialIcons]
-    facebook = "https://www.facebook.com/JasminHennaDesigns"
     instagram = "https://www.instagram.com/hennabyjasmin_seattle/"
-    email = "mailto:jazzhennna@gmail.com"
+    facebook = "https://www.facebook.com/JasminHennaDesigns"
+
+[menus]
+  [[menus.main]]
+    name = "Bridal"
+    pageRef = "/bridal-henna"
+    weight = 10
+  [[menus.main]]
+    name = "Parties & Events"
+    pageRef = "/party"
+    weight = 20
+  [[menus.main]]
+    name = "Simple & Minimal"
+    pageRef = "/minimalistic"
+    weight = 30
+  [[menus.main]]
+    name = "Festivals"
+    pageRef = "/festival-henna"
+    weight = 40
+  [[menus.main]]
+    name = "Jagua"
+    pageRef = "/jagua"
+    weight = 50
+  [[menus.main]]
+    name = "About"
+    pageRef = "/about"
+    weight = 60
+  [[menus.main]]
+    name = "FAQ"
+    pageRef = "/faq"
+    weight = 70
+
+  [[menus.footer]]
+    name = "Contact"
+    pageRef = "/contact"
+    weight = 1

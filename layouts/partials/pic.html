@@ -1,0 +1,21 @@
+{{/* Responsive WebP image.
+  dict: img (resource), alt, sizes, class, eager (bool), ratio (e.g. 0.8 = 4:5, width/height; optional), widths (slice) */}}
+{{- $img := .img.Filter images.AutoOrient -}}
+{{- $widths := .widths | default (slice 400 800 1200) -}}
+{{- $ratio := .ratio -}}
+{{- $set := slice -}}
+{{- $last := "" -}}
+{{- range $widths -}}
+  {{- $w := . -}}
+  {{- if gt $w $img.Width }}{{ $w = $img.Width }}{{ end -}}
+  {{- $r := "" -}}
+  {{- if $ratio -}}
+    {{- $h := int (div (float $w) $ratio) -}}
+    {{- $r = $img.Fill (printf "%dx%d Center webp q78" $w $h) -}}
+  {{- else -}}
+    {{- $r = $img.Resize (printf "%dx webp q78" $w) -}}
+  {{- end -}}
+  {{- $set = $set | append (printf "%s %dw" $r.RelPermalink $r.Width) -}}
+  {{- $last = $r -}}
+{{- end -}}
+<img src="{{ $last.RelPermalink }}" srcset="{{ delimit (uniq $set) ", " }}" sizes="{{ .sizes | default "100vw" }}" width="{{ $last.Width }}" height="{{ $last.Height }}" alt="{{ .alt }}"{{ with .class }} class="{{ . }}"{{ end }}{{ if .eager }} fetchpriority="high"{{ else }} loading="lazy" decoding="async"{{ end }} />
