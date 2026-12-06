@@ -1,0 +1,6 @@
+{{ if not (in (slice "book" "contact") .Layout) }}
+<div class="mobile-bar" role="region" aria-label="Quick contact">
+  <a class="btn btn-ghost" href="sms:{{ site.Params.phone }}">Text Jasmin</a>
+  <a class="btn btn-primary" href="{{ "book/" | relURL }}">Request a booking</a>
+</div>
+{{ end }}

@@ -1,5 +1,57 @@
 {{ define "main" }}
-  {{ partial "title.html" . }}
-  {{ partial "gallery.html" . }}
-  {{ partial "related.html" . }}
+{{ $images := .Resources.ByType "image" }}
+{{ with .Params.gallery_from }}
+  {{ $src := site.GetPage . }}
+  {{ $picked := slice }}
+  {{ range $.Params.gallery_pick }}{{ with $src.Resources.GetMatch . }}{{ $picked = $picked | append . }}{{ end }}{{ end }}
+  {{ $images = $picked }}
+{{ else }}
+  {{ $images = sort $images (.Params.sort_by | default "Name") (.Params.sort_order | default "asc") }}
+{{ end }}
+
+<section class="page-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ "/" | relURL }}">Home</a> <span aria-hidden="true">/</span> <span>{{ .Title }}</span></nav>
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.lead | default .Description }}<p class="lead">{{ . }}</p>{{ end }}
+    {{ if not .Params.private }}
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="{{ "book/" | relURL }}">Request a booking</a>
+      {{ if gt (len $images) 0 }}<a class="btn btn-outline" href="#gallery-title">See {{ len $images }} photos</a>{{ end }}
+    </div>
+    {{ end }}
+  </div>
+</section>
+
+{{ with .Content }}
+<section class="section section-tight">
+  <div class="wrap prose-wrap">
+    <div class="prose">{{ . }}</div>
+  </div>
+</section>
+{{ end }}
+
+{{ if gt (len $images) 0 }}
+<section class="section section-tight" aria-labelledby="gallery-title">
+  <div class="wrap">
+    <h2 class="section-title" id="gallery-title">{{ if .Params.private }}Photos{{ else }}Gallery{{ end }}</h2>
+    {{ partial "gallery.html" (dict "page" . "images" $images) }}
+  </div>
+</section>
+{{ end }}
+
+{{ with .Params.faq }}
+<section class="section section-tint">
+  <div class="wrap prose-wrap">
+    <h2 class="section-title">Questions</h2>
+    {{ partial "faq-list.html" . }}
+    <p><a class="link-arrow" href="{{ "faq/" | relURL }}">More questions and aftercare <span aria-hidden="true">→</span></a></p>
+  </div>
+</section>
+{{ end }}
+
+{{ if not .Params.private }}
+  {{ partial "reviews.html" . }}
+  {{ partial "cta.html" (dict) }}
+{{ end }}
 {{ end }}

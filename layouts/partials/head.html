@@ -1,28 +1,47 @@
+{{- $title := "" -}}
+{{- with .Params.seo_title -}}{{ $title = . }}{{- else -}}{{- if .IsHome -}}{{ $title = site.Title }}{{- else -}}{{ $title = printf "%s | %s" .Title site.Title }}{{- end -}}{{- end -}}
+{{- $desc := .Description | default site.Params.description -}}
+{{- $private := .Params.private -}}
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>{{ with .Title }}{{ . }} -{{ end }} {{ .Site.Title }}</title>
+  <title>{{ $title }}</title>
+  <meta name="description" content="{{ $desc }}" />
   <link rel="canonical" href="{{ .Permalink }}" />
+  <meta name="robots" content="{{ if $private }}noindex, nofollow{{ else }}index, follow, max-image-preview:large{{ end }}" />
+  <meta name="google-site-verification" content="uQAZL7L29D2xNh3lzHxHarVc565dnM3jjiVRspYqOsY" />
+  <meta name="theme-color" content="#0F3035" />
+
   <link rel="icon" type="image/svg+xml" href="{{ "images/favicon.svg" | relURL }}" />
-  <link rel="icon" type="image/png" href="{{ "images/favicon.png" | relURL }}" />
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ "images/favicon-32.png" | relURL }}" />
   <link rel="apple-touch-icon" sizes="180x180" href="{{ "images/apple-touch-icon.png" | relURL }}" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
-  <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ with .Site.Params.description }}{{ . }}{{ end }}{{ end }}" />
-  {{ if .Params.keywords }}
-    <meta name="keywords" content="{{ delimit .Params.keywords `, ` }}" />
-  {{ end }}
-  {{ if .Params.private }}
-    <meta name="robots" content="noindex, nofollow" />
-  {{ else }}
-    <meta name="robots" content="index, follow" />
-  {{ end }}
-  {{ range .AlternativeOutputFormats -}}
-    {{ printf `<link rel="%s" type="%s" href="%s" title="%s" />` .Rel .MediaType.Type .Permalink $.Site.Title | safeHTML }}
-  {{ end -}}
-  {{ partial "opengraph.html" . }}
-  {{ $css := resources.Get "/css/main.scss" | toCSS | minify | fingerprint }}
+  <link rel="manifest" href="{{ "site.webmanifest" | relURL }}" />
+
+  <link rel="preload" href="{{ "fonts/playfair-display-latin.woff2" | relURL }}" as="font" type="font/woff2" crossorigin />
+
+  {{/* Social sharing */}}
+  {{- $shareImg := "" -}}
+  {{- $imgs := .Resources.ByType "image" -}}
+  {{- $pick := .Params.hero_image | default .Params.featured_image -}}
+  {{- with $pick }}{{ with $imgs.GetMatch . }}{{ $shareImg = . }}{{ end }}{{ end -}}
+  {{- if and (not $shareImg) (gt (len $imgs) 0) }}{{ $shareImg = index $imgs 0 }}{{ end -}}
+  {{- if not $shareImg }}{{ with site.Home.Resources.GetMatch site.Home.Params.hero_image }}{{ $shareImg = . }}{{ end }}{{ end -}}
+  <meta property="og:site_name" content="{{ site.Title }}" />
+  <meta property="og:title" content="{{ $title }}" />
+  <meta property="og:description" content="{{ $desc }}" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="{{ .Permalink }}" />
+  <meta property="og:locale" content="en_US" />
+  {{- with $shareImg }}
+  {{- $og := (.Filter images.AutoOrient).Fill "1200x630 Center jpg q80" }}
+  <meta property="og:image" content="{{ $og.Permalink }}" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  {{- end }}
+  <meta name="twitter:card" content="summary_large_image" />
+
+  {{ $base := resources.Get "css/main.scss" | toCSS }}
+  {{ $css := slice $base (resources.Get "css/site.css") | resources.Concat "css/style.css" | minify | fingerprint }}
   <link rel="stylesheet" href="{{ $css.RelPermalink }}" />
   {{ $params := dict
     "closeTitle" (i18n "closeTitle")
@@ -31,20 +50,13 @@
     "arrowNextTitle" (i18n "arrowNextTitle")
     "errorMsg" (i18n "errorMsg")
     "downloadTitle" (i18n "downloadTitle")
-    "boxSpacing" 10
-    "targetRowHeight" 288
+    "boxSpacing" 8
+    "targetRowHeight" 300
     "targetRowHeightTolerance" 0.25
   }}
   {{ $js := resources.Get "js/main.js" | js.Build (dict "minify" true "params" $params) | resources.Fingerprint }}
   <script src="{{ $js.RelPermalink }}" defer></script>
-  {{- partial "head-custom.html" . -}}
-</head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-Q8L0VLFCK2"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
 
-  gtag('config', 'G-Q8L0VLFCK2');
-</script>
+  {{ partial "schema.html" . }}
+  {{ if hugo.IsProduction }}{{ partial "analytics.html" . }}{{ end }}
+</head>

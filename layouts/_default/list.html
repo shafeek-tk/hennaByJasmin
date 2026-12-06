@@ -1,8 +1,4 @@
 {{ define "main" }}
-  {{ partial "title.html" . }}
-  <section class="galleries">
-    {{ range where .Pages "Params.private" "ne" true }}
-      {{ partial "album-card.html" . }}
-    {{ end }}
-  </section>
+<section class="page-hero page-hero-small"><div class="wrap"><h1>{{ .Title }}</h1></div></section>
+<section class="section"><div class="wrap"><ul>{{ range .Pages }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}</ul></div></section>
 {{ end }}

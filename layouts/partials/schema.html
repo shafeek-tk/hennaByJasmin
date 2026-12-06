@@ -1,0 +1,41 @@
+{{- $biz := dict
+  "@context" "https://schema.org"
+  "@type" "BeautySalon"
+  "@id" (printf "%s#business" site.Home.Permalink)
+  "name" "Henna by Jasmin"
+  "alternateName" "Jazz Henna"
+  "description" site.Params.description
+  "url" site.Home.Permalink
+  "logo" ("images/icon-512.png" | absURL)
+  "image" ("images/icon-512.png" | absURL)
+  "telephone" site.Params.phone
+  "email" site.Params.email
+  "address" (dict "@type" "PostalAddress" "addressLocality" site.Params.city "addressRegion" site.Params.region "postalCode" site.Params.postalCode "addressCountry" "US")
+  "areaServed" site.Params.areaServed
+  "sameAs" (slice site.Params.socialIcons.instagram site.Params.socialIcons.facebook)
+  "aggregateRating" (dict "@type" "AggregateRating" "ratingValue" site.Params.rating "reviewCount" site.Params.reviewCount "bestRating" "5")
+-}}
+{{- if .IsHome }}
+<script type="application/ld+json">{{ $biz | jsonify | safeJS }}</script>
+{{- end }}
+{{- if .Params.service }}
+{{- $svc := dict
+  "@context" "https://schema.org"
+  "@type" "Service"
+  "name" .Title
+  "description" .Description
+  "serviceType" "Henna body art"
+  "url" .Permalink
+  "areaServed" site.Params.areaServed
+  "provider" (dict "@id" (printf "%s#business" site.Home.Permalink) "@type" "BeautySalon" "name" "Henna by Jasmin")
+-}}
+<script type="application/ld+json">{{ $svc | jsonify | safeJS }}</script>
+{{- end }}
+{{- with .Params.faq }}
+{{- $qs := slice }}
+{{- range . }}{{ $qs = $qs | append (dict "@type" "Question" "name" .q "acceptedAnswer" (dict "@type" "Answer" "text" .a)) }}{{ end }}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "FAQPage" "mainEntity" $qs | jsonify | safeJS }}</script>
+{{- end }}
+{{- if and (not .IsHome) (not .Params.private) }}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" (slice (dict "@type" "ListItem" "position" 1 "name" "Home" "item" site.Home.Permalink) (dict "@type" "ListItem" "position" 2 "name" .Title "item" .Permalink)) | jsonify | safeJS }}</script>
+{{- end }}

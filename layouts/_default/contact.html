@@ -1,0 +1,32 @@
+{{ define "main" }}
+<section class="page-hero page-hero-small">
+  <div class="wrap">
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.lead }}<p class="lead">{{ . }}</p>{{ end }}
+    <div class="hero-actions"><a class="btn btn-primary btn-lg" href="{{ "book/" | relURL }}">Request a booking</a></div>
+  </div>
+</section>
+<section class="section section-tight">
+  <div class="wrap contact-grid">
+    <div class="card-panel">
+      <h2>Call or text</h2>
+      <p><a class="big-link" href="tel:{{ site.Params.phone }}">{{ site.Params.phoneDisplay }}</a></p>
+      <p><a href="sms:{{ site.Params.phone }}">Send a text</a></p>
+    </div>
+    <div class="card-panel">
+      <h2>Email</h2>
+      <p><a class="big-link" href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></p>
+    </div>
+    <div class="card-panel">
+      <h2>Studio</h2>
+      <p>15325 NE 9th Pl, Apt 102<br />Bellevue, WA 98007</p>
+      <p>By appointment, daily until 9 PM.<br />Jasmin also travels across the Seattle area.</p>
+    </div>
+    <div class="card-panel">
+      <h2>Follow along</h2>
+      <p>New designs every week on Instagram.</p>
+      {{ partial "social-icons.html" . }}
+    </div>
+  </div>
+</section>
+{{ end }}

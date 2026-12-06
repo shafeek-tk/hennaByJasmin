@@ -1,0 +1,98 @@
+{{ define "main" }}
+{{ $hero := .Resources.GetMatch .Params.hero_image }}
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow">Henna artist in Bellevue &amp; Seattle</p>
+      <h1>Henna for every celebration, from your wedding to your weekend.</h1>
+      <p class="hero-lead">Natural henna and jagua by Jasmin. Bridal mehndi, parties, festivals and simple everyday designs, at the Bellevue studio or wherever you celebrate.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary btn-lg" href="{{ "book/" | relURL }}">Request a booking</a>
+        <a class="btn btn-outline btn-lg" href="#services">See the work</a>
+      </div>
+      {{ partial "rating.html" . }}
+    </div>
+    {{ with $hero }}
+    <div class="hero-media">
+      {{ partial "pic.html" (dict "img" . "alt" "Bride in a silver lehenga raising her hand to show fine bridal henna, seated in a garden" "sizes" "(min-width: 900px) 45vw, 100vw" "ratio" 0.8 "widths" (slice 480 800 1100) "eager" true) }}
+    </div>
+    {{ end }}
+  </div>
+</section>
+
+<section class="section" id="services">
+  <div class="wrap">
+    <p class="eyebrow">What Jasmin does</p>
+    <h2 class="section-title">Henna for every kind of day</h2>
+    <div class="service-grid">
+      {{ range (where site.RegularPages "Params.service" true).ByWeight }}
+        {{ $src := . }}
+        {{ with .Params.card_image_from }}{{ $src = site.GetPage . }}{{ end }}
+        {{ $img := "" }}
+        {{ with .Params.card_image }}{{ $img = $src.Resources.GetMatch . }}{{ end }}
+        <a class="service-card{{ if not $img }} service-card-plain{{ end }}" href="{{ .RelPermalink }}">
+          {{ with $img }}
+            <div class="service-img">{{ partial "pic.html" (dict "img" . "alt" "" "sizes" "(min-width: 1000px) 20vw, (min-width: 640px) 45vw, 90vw" "ratio" 0.8 "widths" (slice 360 600)) }}</div>
+          {{ else }}
+            <div class="service-img service-img-plain" aria-hidden="true">{{ partial "logo.html" . }}</div>
+          {{ end }}
+          <div class="service-body">
+            <h3>{{ .Title }}</h3>
+            <p>{{ .Params.card_text }}</p>
+            <span class="link-arrow">Explore <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint">
+  <div class="wrap why">
+    <div>
+      <p class="eyebrow">Why Jasmin</p>
+      <h2 class="section-title">Natural paste. Fine detail. A calm, happy experience.</h2>
+    </div>
+    <ul class="why-list">
+      <li><strong>100% natural paste.</strong> Henna powder, sugar and essential oils. No PPD, ever.</li>
+      <li><strong>Fine, detailed work</strong> from full bridal sets to a single small flower.</li>
+      <li><strong>Studio or on location.</strong> Bellevue studio, or Jasmin comes to you anywhere in the Seattle area.</li>
+      <li><strong>Loved by clients.</strong> Rated {{ site.Params.rating }} from {{ site.Params.reviewCount }} Google reviews.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <p class="eyebrow">Recent work</p>
+    <h2 class="section-title">A few favourites</h2>
+    <div class="recent-grid">
+      {{ range .Params.recent }}
+        {{ $p := site.GetPage .from }}
+        {{ $img := $p.Resources.GetMatch .src }}
+        {{ with $img }}
+        <a class="recent-item" href="{{ $p.RelPermalink }}">
+          {{ partial "pic.html" (dict "img" . "alt" (partial "alt.html" (dict "img" . "page" $p)) "sizes" "(min-width: 900px) 25vw, 50vw" "ratio" 1 "widths" (slice 320 560)) }}
+        </a>
+        {{ end }}
+      {{ end }}
+    </div>
+    <p class="center"><a class="btn btn-outline" href="{{ "bridal-henna/" | relURL }}">See the full bridal gallery</a></p>
+  </div>
+</section>
+
+{{ partial "reviews.html" . }}
+
+<section class="section">
+  <div class="wrap about-teaser">
+    <div>
+      <p class="eyebrow">Meet the artist</p>
+      <h2 class="section-title">Hi, I'm Jasmin.</h2>
+      <p>I create henna from my studio in Bellevue and at weddings, parties and festivals across the Seattle area. I mix natural paste, love fine detail, and want every client, from brides to first-timers, to leave smiling.</p>
+      <p><a class="link-arrow" href="{{ "about/" | relURL }}">More about Jasmin <span aria-hidden="true">→</span></a></p>
+    </div>
+  </div>
+</section>
+
+{{ partial "cta.html" (dict) }}
+{{ end }}

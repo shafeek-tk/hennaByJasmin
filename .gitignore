@@ -5,4 +5,7 @@
 .hugo_build.lock
 /resources/
 public/
-/static/
+
+
+# Local agent context (not committed)
+AGENTS.md

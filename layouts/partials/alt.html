@@ -1,0 +1,4 @@
+{{- /* Alt text for an image resource: front matter title, else a generic description. */ -}}
+{{- $alt := "" -}}
+{{- if ne .img.Title .img.Name }}{{ $alt = .img.Title }}{{ else }}{{ $alt = printf "Henna design by Henna by Jasmin, %s" (.page.Title | lower) }}{{ end -}}
+{{- return $alt -}}
