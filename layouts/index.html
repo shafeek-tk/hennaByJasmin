@@ -53,6 +53,7 @@
       {{ $count := len $all }}
       {{ $img := "" }}
       {{ with .Params.card_image }}{{ $img = $src.Resources.GetMatch . }}{{ end }}
+      {{ if and (not $img) (gt $count 0) }}{{ $img = index $all 0 }}{{ end }}
       {{ if and $img (gt $count 0) }}
       {{ $back := slice }}
       {{ range $all }}{{ if and (lt (len $back) 2) (ne .Name $img.Name) }}{{ $back = $back | append . }}{{ end }}{{ end }}

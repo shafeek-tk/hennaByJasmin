@@ -58,6 +58,10 @@ disableKinds = ["taxonomy", "term", "RSS"]
     pageRef = "/minimalistic"
     weight = 30
   [[menus.main]]
+    name = "Jagua"
+    pageRef = "/jagua"
+    weight = 40
+  [[menus.main]]
     name = "About"
     pageRef = "/about"
     weight = 60
