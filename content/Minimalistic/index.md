@@ -6,8 +6,7 @@ description: "A small henna design just because: fingers, wrist or ankle. Clean,
 lead: "Not every henna needs a wedding. A small, simple design on a finger, wrist or ankle, just because."
 card_text: "One small design, just because. Great for first-timers."
 featured_image: IMG_1156.jpg
-card_image_from: party
-card_image: IMG_6792.jpg
+card_image: IMG_5325.jpg
 service: true
 weight: 3
 sort_by: Name

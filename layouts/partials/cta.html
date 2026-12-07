@@ -3,11 +3,18 @@
     <div class="cta-card">
       <div class="cta-art" aria-hidden="true">{{ partial "mandala.html" . }}</div>
       <div class="cta-pics" aria-hidden="true">
-        {{ range $i, $r := first 3 (site.Home.Params.recent | default slice) }}
-          {{ with site.GetPage $r.from }}{{ with .Resources.GetMatch $r.src }}
-            {{ $t := (.Filter images.AutoOrient).Fill "200x200 Center webp q75" }}
-            <img src="{{ $t.RelPermalink }}" width="100" height="100" alt="" loading="lazy" />
-          {{ end }}{{ end }}
+        {{/* On an album page, show that album's own photos; elsewhere, the first three Recent work picks. */}}
+        {{ $pics := slice }}
+        {{ with .page }}{{ if .Params.service }}{{ $pics = first 3 (.Resources.ByType "image") }}{{ end }}{{ end }}
+        {{ if not $pics }}
+          {{ range first 3 (site.Home.Params.recent | default slice) }}
+            {{ $src := .src }}
+            {{ with site.GetPage .from }}{{ with .Resources.GetMatch $src }}{{ $pics = $pics | append . }}{{ end }}{{ end }}
+          {{ end }}
+        {{ end }}
+        {{ range $pics }}
+          {{ $t := (.Filter images.AutoOrient).Fill "200x200 Center webp q75" }}
+          <img src="{{ $t.RelPermalink }}" width="100" height="100" alt="" loading="lazy" />
         {{ end }}
       </div>
       <h2>{{ .title | default "Got a date? Let's make it <em>beautiful</em>." | safeHTML }}</h2>

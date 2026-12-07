@@ -1,6 +1,8 @@
 {{ define "main" }}
-{{ $hero := .Resources.GetMatch .Params.hero_image }}
 {{ $bridal := site.GetPage "bridal-henna" }}
+{{/* The hero opens the Bridal album, so its photo comes from the Bridal folder. */}}
+{{ $hero := $bridal.Resources.GetMatch ($bridal.Params.featured_image | default "") }}
+{{ if not $hero }}{{ $hero = .Resources.GetMatch .Params.hero_image }}{{ end }}
 <section class="intro">
   <div class="wrap">
     <h1 class="intro-title">Henna for weddings, parties &amp; <em>every celebration</em></h1>

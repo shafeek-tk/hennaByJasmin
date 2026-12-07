@@ -61,5 +61,5 @@
   </div>
 </nav>
 {{ end }}
-{{ if not .Params.private }}{{ partial "cta.html" (dict) }}{{ end }}
+{{ if not .Params.private }}{{ partial "cta.html" (dict "page" .) }}{{ end }}
 {{ end }}
