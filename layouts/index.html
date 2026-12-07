@@ -97,20 +97,5 @@
   </div>
 </section>
 
-{{ $recent := slice }}
-{{ range .Params.recent }}
-  {{ $p := site.GetPage .from }}
-  {{ with $p.Resources.GetMatch .src }}{{ $recent = $recent | append . }}{{ end }}
-{{ end }}
-{{ with first 12 $recent }}
-<section class="latest" aria-labelledby="gallery-title">
-  <div class="wrap">
-    <div class="ornament" aria-hidden="true">{{ partial "flourish.html" . }}</div>
-    <h2 class="label" id="gallery-title">Recent work</h2>
-    {{ partial "gallery.html" (dict "page" $ "images" . "grid" true) }}
-  </div>
-</section>
-{{ end }}
-
 {{ partial "cta.html" (dict) }}
 {{ end }}
