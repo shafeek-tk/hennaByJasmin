@@ -34,7 +34,7 @@ disableKinds = ["taxonomy", "term", "RSS"]
   # Google rating shown on the site. Update it when the Google profile changes.
   rating = "5.0"
   reviewCount = 143
-  googleReviewsUrl = "https://www.google.com/maps/search/?api=1&query=Henna+by+Jasmin+Bellevue+WA"
+  googleReviewsUrl = "https://www.google.com/search?q=Henna+by+Jasmin+Bellevue+WA+reviews"
 
   # Paste the Tally form ID here (the part after tally.so/r/) to embed it on /book/.
   # While it is empty, /book/ shows a built-in form that sends the request by text or email.
