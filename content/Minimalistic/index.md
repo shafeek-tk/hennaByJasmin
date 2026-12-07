@@ -8,6 +8,8 @@ card_text: "One small design, just because. Great for first-timers."
 featured_image: IMG_1156.jpg
 card_image: IMG_5325.jpg
 service: true
+# Older photos, shown after the newer ones.
+show_last: [2024-10-19_13-03-41_478.jpeg, 2024-10-29_11-06-50_595.jpeg, IMG_1156.jpg, IMG_2803.jpg, IMG_2942.jpg, IMG_4913.jpg, IMG_6500.jpg, IMG_6501.jpg, IMG_6503.jpg, IMG_6504.jpg, IMG_6505.jpg, IMG_7372.jpg, IMG_8392.jpg, IMG_8489.jpg, IMG_8492.jpg, IMG_8498.jpg, IMG_9570.jpg]
 weight: 3
 sort_by: Name
 sort_order: desc

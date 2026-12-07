@@ -6,8 +6,10 @@ description: "Henna for birthdays, baby showers, sangeets, Eid, Diwali, Karwa Ch
 lead: "Henna for every celebration: birthdays and baby showers, mehndi nights and sangeets, Eid, Diwali, Karwa Chauth and Teej, and community and company events. Festival weeks fill fast, so book early."
 card_text: "Birthdays, sangeets, Eid, Diwali, Karwa Chauth and events of every size."
 featured_image: IMG_2933.jpg
-card_image: IMG_9597.jpg
+card_image: IMG_5411.jpg
 service: true
+# Older photos, shown after the newer ones.
+show_last: [IMG_0150.jpg, IMG_0160.jpg, IMG_1463.jpg, IMG_2469.jpg, IMG_2528.jpg, IMG_2624.jpg, IMG_2795.jpg, IMG_2815.jpg, IMG_2827.jpg, IMG_2933.jpg, IMG_2934.jpg, IMG_4625.jpg, IMG_4779.jpg, IMG_4800.jpg, IMG_4822.jpg, IMG_4861.jpg, IMG_4862.jpg, IMG_4871.jpg, IMG_4885.jpg, IMG_4923.jpg, IMG_4932.jpg, IMG_4947.jpg, IMG_6792.jpg, IMG_6797.jpg, IMG_6877.jpg, IMG_6996.jpg, IMG_8324.jpg, IMG_9239.jpg, IMG_9360.jpg, IMG_9578.jpg, IMG_9597.jpg]
 weight: 2
 aliases:
   - /festival-henna/

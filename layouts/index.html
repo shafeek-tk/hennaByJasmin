@@ -53,6 +53,12 @@
         {{ $all = $picked }}
       {{ end }}
       {{ $count := len $all }}
+      {{/* The card shows and rotates only the newer photos; older ones are listed in show_last. */}}
+      {{ with .Params.show_last }}
+        {{ $last := . }}{{ $fresh := slice }}
+        {{ range $all }}{{ if not (in $last .Name) }}{{ $fresh = $fresh | append . }}{{ end }}{{ end }}
+        {{ if $fresh }}{{ $all = $fresh }}{{ end }}
+      {{ end }}
       {{ $img := "" }}
       {{ with .Params.card_image }}{{ $img = $src.Resources.GetMatch . }}{{ end }}
       {{ if and (not $img) (gt $count 0) }}{{ $img = index $all 0 }}{{ end }}
