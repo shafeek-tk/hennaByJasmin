@@ -58,7 +58,7 @@ disableKinds = ["taxonomy", "term", "RSS"]
     pageRef = "/minimalistic"
     weight = 30
   [[menus.main]]
-    name = "Jagua"
+    name = "Natural Black"
     pageRef = "/jagua"
     weight = 40
   [[menus.main]]
@@ -71,7 +71,7 @@ disableKinds = ["taxonomy", "term", "RSS"]
     weight = 70
 
   [[menus.footer]]
-    name = "Jagua"
+    name = "Natural black jagua"
     pageRef = "/jagua"
     weight = 10
   [[menus.footer]]
