@@ -7,6 +7,12 @@
   {{ $images = $picked }}
 {{ else }}
   {{ $images = sort $images (.Params.sort_by | default "Name") (.Params.sort_order | default "asc") }}
+  {{ with .Params.show_last }}
+    {{ $last := . }}
+    {{ $front := slice }}{{ $back := slice }}
+    {{ range $images }}{{ if in $last .Name }}{{ $back = $back | append . }}{{ else }}{{ $front = $front | append . }}{{ end }}{{ end }}
+    {{ $images = $front | append $back }}
+  {{ end }}
 {{ end }}
 
 {{ $albums := slice }}

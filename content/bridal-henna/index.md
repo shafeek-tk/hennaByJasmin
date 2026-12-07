@@ -8,6 +8,8 @@ card_text: "Detailed, made-for-you mehndi for your wedding and mehndi night."
 featured_image: 2023-11-19_09-49-13_163.jpeg
 card_image: IMG_0963.jpg
 service: true
+# Older photos, shown after the newer ones.
+show_last: [2023-11-19_09-49-13_163.jpeg, 2024-07-05_18-57-23_550.jpg, 2024-07-19_12-56-46_485.jpg, IMG_0026.jpg, IMG_0110.jpg, IMG_0259.jpg, IMG_0265.jpg, IMG_0963.jpg, IMG_1210.jpg, IMG_1423.jpg, IMG_2321.jpg, IMG_3231.jpg, IMG_3358.jpg, IMG_3364.jpg, IMG_3384.jpg, IMG_3711.jpg, IMG_3971.jpg, IMG_3986.jpg, IMG_4062.jpg, IMG_4211.jpg, IMG_4218.jpg, IMG_4585.jpg, IMG_4769.jpg, IMG_4836.jpg, IMG_5577.jpg, IMG_6455.jpg, IMG_6497.jpg, IMG_6498.jpg, IMG_7775.jpg, IMG_8370.jpg, bridal_1.png, hemnna_main_2.jpeg, henna_3.jpg, latest_bride.jpeg, latest_bride_2.jpeg, latest_bride_3.jpeg, latest_henna_4.jpeg, main_henna.jpg]
 weight: 1
 aliases:
   - /featured-album/
