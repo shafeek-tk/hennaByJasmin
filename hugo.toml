@@ -2,7 +2,7 @@ baseURL = 'https://www.hennabyjasmin.com/'
 languageCode = 'en-us'
 title = 'Henna by Jasmin'
 theme = "gallery"
-timeout = "300s"  # 5 minutes in seconds
+timeout = "1200s"  # 20 minutes: a cold build resizes ~1,500 photos
 copyright = 'Henna by Jasmin and Jazz Henna are trade names of the owner, based in Bellevue, Washington.'
 
 # No category or tag pages: they only produced empty, indexable pages.
