@@ -4,7 +4,7 @@
 @font-face { font-family: "Jost"; font-style: normal; font-weight: 400 500; font-display: swap; src: url("/fonts/jost-latin.woff2") format("woff2"); }
 
 :root {
-  --bg: #faf8f5;
+  --bg: #fdfcfa;
   --paper: #fff;
   --ink: #1f1a17;
   --ink-2: #3b342f;
@@ -55,7 +55,7 @@ p { margin: 0 0 1em; }
 .text-link:hover, .prose a:hover { color: var(--accent); }
 
 /* Header */
-.site-header { position: sticky; top: 0; z-index: 50; background: rgba(250, 248, 245, .78); backdrop-filter: blur(10px); }
+.site-header { position: sticky; top: 0; z-index: 50; background: rgba(253, 252, 250, .8); backdrop-filter: blur(10px); }
 .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; padding-top: 1.1rem; padding-bottom: 1.1rem; }
 .brand { text-decoration: none; color: var(--ink); }
 .brand-name { font-family: var(--serif); font-weight: 600; font-size: 1.7rem; letter-spacing: .02em; white-space: nowrap; }
@@ -92,7 +92,7 @@ p { margin: 0 0 1em; }
 /* Home */
 .intro { position: relative; overflow: hidden; padding: 2.5rem 0 3.5rem; text-align: center; }
 .intro > .wrap { position: relative; }
-.bg-art { position: fixed; z-index: 0; left: 50%; top: 50%; width: max(130vmax, 1100px); aspect-ratio: 1; transform: translate(-50%, -50%); color: var(--art); opacity: .12; pointer-events: none; }
+.bg-art { position: fixed; z-index: 0; left: 50%; top: 50%; width: max(130vmax, 1100px); aspect-ratio: 1; transform: translate(-50%, -50%); color: var(--art); opacity: .07; pointer-events: none; }
 .bg-art .mandala { display: block; width: 100%; height: 100%; animation: spin 150s linear infinite; will-change: transform; }
 @media (min-width: 761px) { .bg-art .mandala { animation-duration: 480s; } }
 main, .site-footer { position: relative; z-index: 1; }
