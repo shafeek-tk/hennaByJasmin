@@ -50,17 +50,13 @@ disableKinds = ["taxonomy", "term", "RSS"]
     pageRef = "/bridal-henna"
     weight = 10
   [[menus.main]]
-    name = "Parties"
+    name = "Party & Festival"
     pageRef = "/party"
     weight = 20
   [[menus.main]]
     name = "Minimal"
     pageRef = "/minimalistic"
     weight = 30
-  [[menus.main]]
-    name = "Festival"
-    pageRef = "/festival-henna"
-    weight = 40
   [[menus.main]]
     name = "About"
     pageRef = "/about"

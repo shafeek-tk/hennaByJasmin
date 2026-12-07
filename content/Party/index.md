@@ -1,14 +1,16 @@
 ---
-linkTitle: "Parties & Events"
-title: Party & Event Henna
-seo_title: "Henna for Parties & Events in Seattle | Henna by Jasmin"
-description: "Henna for birthdays, baby showers, sangeets, school and company events across Seattle and Bellevue. Jasmin and co-artists can cover large guest lists."
-lead: "Henna for your guests, from birthdays and baby showers to sangeets, cultural nights and company events."
-card_text: "Henna for your guests, from birthdays to sangeets and company events."
+linkTitle: "Party & Festival"
+title: Party & Festival Henna
+seo_title: "Party, Festival & Event Henna in Seattle | Henna by Jasmin"
+description: "Henna for birthdays, baby showers, sangeets, Eid, Diwali, Karwa Chauth and company events across Seattle and Bellevue. Jasmin and co-artists can cover large guest lists."
+lead: "Henna for every celebration: birthdays and baby showers, mehndi nights and sangeets, Eid, Diwali, Karwa Chauth and Teej, and community and company events. Festival weeks fill fast, so book early."
+card_text: "Birthdays, sangeets, Eid, Diwali, Karwa Chauth and events of every size."
 featured_image: IMG_2933.jpg
 card_image: IMG_9597.jpg
 service: true
 weight: 2
+aliases:
+  - /festival-henna/
 sort_by: Name
 sort_order: desc
 faq:
@@ -18,6 +20,10 @@ faq:
     a: "A table, chairs and good light. For outdoor events, cover from sun and rain."
   - q: "Do you do corporate and community events?"
     a: "Yes. Henna booths work well at cultural festivals, school events, office celebrations and performances."
+  - q: "How early should I book for a festival?"
+    a: "As soon as you know your plans. The days right before Eid, Diwali and Karwa Chauth fill first, and evening slots go fastest."
+  - q: "Can you come to our home for the whole family?"
+    a: "Yes. Family and friend gatherings are a festival favourite. Tell us how many people want henna."
 build:
   publishResources: false
 params:
@@ -111,10 +117,14 @@ Henna is a lovely way to bring people together. Jasmin sets up at your home or v
 
 ## Popular for
 
-- Birthdays, bridal showers and baby showers
-- Mehndi nights and sangeets
-- Eid, Diwali and other celebrations at home
-- Cultural festivals, school events and company celebrations
+- **Bridal celebrations:** bridal showers, mehndi nights and sangeets, with henna for the bride's family and guests
+- **Birthday parties:** from kids' parties to milestone birthdays, plus baby showers and gender reveals
+- **Festivals:** Eid and Chand Raat, Diwali, Karwa Chauth and Teej, for one person or the whole family
+- **Events:** cultural festivals, temple, mosque and school events, office celebrations and performances
+
+## Festival dates fill fast
+
+Festival dates are fixed, so slots go quickly, and the nights before Eid, Diwali and Karwa Chauth are the busiest of the year. Send a request with your date and how many people want henna, and Jasmin will confirm a time.
 
 ## What affects your quote
 
