@@ -27,7 +27,7 @@
 
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 body {
-  margin: 0; background: var(--bg); color: var(--ink);
+  margin: 0; background: var(--bg); color: var(--ink); font-variant-numeric: lining-nums;
   font: 400 1.0625rem/1.7 var(--sans); -webkit-font-smoothing: antialiased;
   display: flex; flex-direction: column; min-height: 100vh;
 }
