@@ -113,3 +113,22 @@ if (covers.length) {
   }, { threshold: 0.4 });
   covers.forEach((c) => io.observe(c));
 }
+
+// Floating Book button: show after the first screen, hide while the page's own booking box or footer is on screen.
+const fab = document.getElementById("book-fab");
+if (fab) {
+  const blockers = new Set();
+  const update = () => {
+    const show = window.scrollY > window.innerHeight * 0.6 && blockers.size === 0;
+    fab.classList.toggle("is-shown", show);
+    fab.setAttribute("aria-hidden", String(!show));
+    fab.tabIndex = show ? 0 : -1;
+  };
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((en) => (en.isIntersecting ? blockers.add(en.target) : blockers.delete(en.target)));
+    update();
+  });
+  document.querySelectorAll(".cta-card, .site-footer, .intro-actions").forEach((el) => io.observe(el));
+  window.addEventListener("scroll", update, { passive: true });
+  update();
+}
