@@ -9,18 +9,7 @@
     <p class="intro-text">Natural henna in Bellevue &amp; across Seattle.</p>
     <div class="intro-actions">
       <span class="book-wrap">
-        {{ range (slice "tl" "br") }}
-        <svg class="hf hf-{{ . }}" viewBox="0 0 60 60" aria-hidden="true" focusable="false">
-          <path class="hf-line" pathLength="1" d="M8 44 C4 26 14 10 32 6 C40 4 46 8 44 14 C42 19 36 17 37 13"/>
-          <path class="hf-line hf-l2" pathLength="1" d="M14 40 C12 28 20 16 32 13"/>
-          <path class="hf-leaf" style="--d:1s" d="M10 26 C4 24 1 19 2 13 C8 15 11 20 10 26 Z"/>
-          <path class="hf-leaf" style="--d:1.15s" d="M22 12 C20 6 23 2 28 0 C30 5 27 10 22 12 Z"/>
-          <circle class="hf-dot" style="--d:1.25s" cx="9" cy="51" r="1.7"/>
-          <circle class="hf-dot" style="--d:1.35s" cx="10" cy="57" r="1.3"/>
-          <circle class="hf-dot" style="--d:1.25s" cx="51" cy="9" r="1.7"/>
-          <circle class="hf-dot" style="--d:1.35s" cx="57" cy="10" r="1.3"/>
-        </svg>
-        {{ end }}
+        {{ range (slice "tl" "br") }}{{ partial "henna-sprig.html" (printf "hf-%s" .) }}{{ end }}
         <a class="pill pill-henna" href="{{ "book/" | relURL }}">Book your henna</a>
       </span>
       <a class="pill pill-soft" href="sms:{{ site.Params.phone }}">Text Jasmin</a>
@@ -37,6 +26,7 @@
       {{ with $hero }}{{ partial "pic.html" (dict "img" . "alt" "Bride in a silver lehenga raising her hand to show her bridal henna, seated in a garden" "class" "hero-img" "sizes" "(min-width: 1320px) 1240px, 100vw" "widths" (slice 800 1400 2000) "eager" true) }}{{ end }}
       {{ with $bridal }}<span class="hero-tag">{{ .LinkTitle }} <span>· {{ len (.Resources.ByType "image") }} photos</span></span></a>{{ end }}
     </div>
+    {{ range (slice "tl" "br") }}{{ partial "henna-sprig.html" (printf "hf-hero hf-%s" .) }}{{ end }}
     </div>
   </div>
 </section>
@@ -90,16 +80,46 @@
   </div>
 </section>
 
-<section class="reviews-band" aria-label="Google reviews">
+<section class="reviews-band" aria-label="Google reviews and social media">
   <div class="wrap">
-    <div class="g-card">
-      <div class="g-head">{{ partial "google-g.html" . }}Google Reviews</div>
-      <div class="g-score">
-        <span class="g-num">{{ site.Params.rating }}</span>
-        <span class="g-stars g-stars-lg" role="img" aria-label="{{ site.Params.rating }} out of 5 stars">★★★★★</span>
-        <span class="g-based">Based on {{ site.Params.reviewCount }} reviews</span>
+    <div class="love">
+      <h2 class="love-title">Loved across <em>Seattle</em></h2>
+      <p class="love-sub">Rated {{ site.Params.rating }} on Google, with new designs shared every week.</p>
+      <div class="love-grid">
+        <a class="love-card" href="{{ site.Params.googleReviewsUrl }}" target="_blank" rel="noopener">
+          <span class="love-top"><span class="love-ico g">{{ partial "google-g.html" . }}</span>Google reviews</span>
+          <span class="love-big"><span class="love-num">{{ site.Params.rating }}</span><span class="love-stars" role="img" aria-label="{{ site.Params.rating }} out of 5 stars">★★★★★</span></span>
+          <span class="love-note">From {{ site.Params.reviewCount }} brides, families and party hosts</span>
+          <span class="love-cta">Read the reviews</span>
+        </a>
+        {{ with site.Params.socialIcons }}
+        {{ with .instagram }}
+        <a class="love-card" href="{{ . }}" target="_blank" rel="noopener">
+          <span class="love-top"><span class="love-ico ig"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7C8.3 24 8.7 24 12 24s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg></span>Instagram</span>
+          {{/* Three recent Bridal and Party photos: picks 4 to 6 of the home page's recent list (the CTA below shows the first three). */}}
+          <span class="love-thumbs">
+            {{ range first 3 (after 3 (site.Home.Params.recent | default slice)) }}
+              {{ $src := .src }}
+              {{ with site.GetPage .from }}{{ $page := . }}{{ with .Resources.GetMatch $src }}
+                {{ $t := (.Filter images.AutoOrient).Fill "200x200 Center webp q75" }}
+                <img src="{{ $t.RelPermalink }}" width="100" height="100" alt="{{ partial "alt.html" (dict "img" . "page" $page) }}" loading="lazy" />
+              {{ end }}{{ end }}
+            {{ end }}
+          </span>
+          <span class="love-note">@hennabyjasmin_seattle · new work every week</span>
+          <span class="love-cta">Follow on Instagram</span>
+        </a>
+        {{ end }}
+        {{ with .facebook }}
+        <a class="love-card" href="{{ . }}" target="_blank" rel="noopener">
+          <span class="love-top"><span class="love-ico fb"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.3v7A10 10 0 0 0 22 12z"/></svg></span>Facebook</span>
+          <span class="love-big"><span class="love-name">Jasmin Henna Designs</span></span>
+          <span class="love-note">Message Jasmin, see event updates and behind the scenes</span>
+          <span class="love-cta">Visit the page</span>
+        </a>
+        {{ end }}
+        {{ end }}
       </div>
-      <a class="pill pill-soft g-btn" href="{{ site.Params.googleReviewsUrl }}" target="_blank" rel="noopener">See all reviews</a>
     </div>
   </div>
 </section>
