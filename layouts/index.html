@@ -32,7 +32,6 @@
 <section class="hero">
   <div class="wrap">
     <div class="hero-frame">
-    {{ range (slice "tl" "tr" "bl" "br") }}{{ partial "hero-corner.html" . }}{{ end }}
     <div class="hero-card">
       {{ with $bridal }}<a class="hero-link" href="{{ .RelPermalink }}" aria-label="Open the {{ .LinkTitle }} album">{{ end }}
       {{ with $hero }}{{ partial "pic.html" (dict "img" . "alt" "Bride in a silver lehenga raising her hand to show her bridal henna, seated in a garden" "class" "hero-img" "sizes" "(min-width: 1320px) 1240px, 100vw" "widths" (slice 800 1400 2000) "eager" true) }}{{ end }}
