@@ -32,7 +32,7 @@
     <h1>{{ .LinkTitle }}</h1>
     <div class="ornament ornament-sm" aria-hidden="true">{{ partial "flourish.html" . }}</div>
     {{ if gt (len $images) 0 }}<p class="count">{{ len $images }} photos</p>{{ end }}
-    {{ if not .Params.private }}<p class="head-cta"><a class="pill pill-chip" href="{{ "book/" | relURL }}">Book this style <svg class="arr" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>{{ end }}
+    {{ if not .Params.private }}<p class="head-cta"><a class="pill pill-chip" href="{{ "book/" | relURL }}">Book this style</a></p>{{ end }}
   </div>
 </section>
 
@@ -62,8 +62,8 @@
 {{ range $i, $a := $albums }}{{ if eq $a.page.RelPermalink $.RelPermalink }}{{ $next = (index $albums (mod (add $i 1) (len $albums))).page }}{{ end }}{{ end }}
 <nav class="album-next" aria-label="More albums">
   <div class="wrap">
-    <a class="album-all" href="{{ "/" | relURL }}#albums"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M16 10H5m4-4-4 4 4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> All albums</a>
-    {{ with $next }}<a class="album-next-link" href="{{ .RelPermalink }}"><span>Next album</span> {{ .LinkTitle }} <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>{{ end }}
+    <a class="album-all" href="{{ "/" | relURL }}#albums">All albums</a>
+    {{ with $next }}<a class="album-next-link" href="{{ .RelPermalink }}"><span>Next album</span> {{ .LinkTitle }}</a>{{ end }}
   </div>
 </nav>
 {{ end }}

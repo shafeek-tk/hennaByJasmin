@@ -20,7 +20,7 @@
       <h2>{{ .title | default "Got a date? Let's make it <em>beautiful</em>." | safeHTML }}</h2>
       <p>{{ .text | default "Tell Jasmin your occasion. She replies within 24 hours with ideas and a quote." }}</p>
       <div class="intro-actions">
-        <a class="pill pill-light" href="{{ "book/" | relURL }}">Request a booking <svg class="arr" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="pill pill-light" href="{{ "book/" | relURL }}">Request a booking</a>
         <a class="pill pill-ghost" href="sms:{{ site.Params.phone }}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4h12a1.5 1.5 0 0 1 1.5 1.5v7A1.5 1.5 0 0 1 16 14H8l-4 3v-3a1.5 1.5 0 0 1-1.5-1.5v-7A1.5 1.5 0 0 1 4 4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg> Text {{ site.Params.phoneDisplay }}</a>
       </div>
     </div>

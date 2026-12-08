@@ -76,12 +76,11 @@
           <div class="album-cover"{{ if $more }} data-rotate{{ end }}>
             {{ partial "pic.html" (dict "img" $img "alt" "" "class" "slide is-active" "sizes" "(min-width: 900px) 25vw, 50vw" "ratio" 0.8 "widths" (slice 420 700 1000)) }}
             {{ range $more }}{{ partial "pic.html" (dict "img" . "alt" "" "class" "slide" "sizes" "(min-width: 900px) 25vw, 50vw" "ratio" 0.8 "widths" (slice 420 700)) }}{{ end }}
-            <span class="album-badge">{{ $count }} photos</span>
           </div>
         </div>
         <div class="album-meta">
-          <h2>{{ .LinkTitle }}</h2>
-          <span class="album-open">View album <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <h2><span class="album-name">{{ .LinkTitle }}</span></h2>
+          <span class="album-count">{{ $count }} photos</span>
         </div>
       </a>
       {{ end }}
