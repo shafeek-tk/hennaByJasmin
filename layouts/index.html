@@ -6,7 +6,7 @@
 <section class="intro">
   <div class="wrap">
     <h1 class="intro-title">Henna for weddings, parties &amp; <em>every celebration</em></h1>
-    <p class="intro-text">Natural henna in Bellevue &amp; across Seattle.</p>
+    <p class="intro-text">Seattle-based henna artist, traveling across America <svg class="plane" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15.5v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0v5l-8 5v2l8-2.5v5.5l-2 1.5V22l3.5-1 3.5 1v-1.5l-2-1.5V13l8 2.5z"/></svg></p>
     <div class="intro-actions">
       <span class="book-wrap">
         {{ range (slice "tl" "br") }}{{ partial "henna-sprig.html" (printf "hf-%s" .) }}{{ end }}
@@ -26,7 +26,7 @@
       {{ with $hero }}{{ partial "pic.html" (dict "img" . "alt" "Bride in a silver lehenga raising her hand to show her bridal henna, seated in a garden" "class" "hero-img" "sizes" "(min-width: 1320px) 1240px, 100vw" "widths" (slice 800 1400 2000) "eager" true) }}{{ end }}
       {{ with $bridal }}<span class="hero-tag">{{ .LinkTitle }} <span>· {{ len (.Resources.ByType "image") }} photos</span></span></a>{{ end }}
     </div>
-    {{ range (slice "tl" "br") }}{{ partial "henna-sprig.html" (printf "hf-hero hf-%s" .) }}{{ end }}
+    {{ range (slice "tr" "bl") }}{{ partial "henna-sprig.html" (printf "hf-hero hf-%s" .) }}{{ end }}
     </div>
   </div>
 </section>
